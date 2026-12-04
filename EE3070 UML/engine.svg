@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="1288px" preserveAspectRatio="none" style="width:2290px;height:1288px;background:#FFFFFF;" version="1.1" viewBox="0 0 2290 1288" width="2290px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <!--class EffectResolver-->
+        <g id="elem_EffectResolver">
+            <rect codeLine="4" fill="#F1F1F1" height="78.8281" id="EffectResolver" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="456" x="7" y="1106"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="92" x="189" y="1125.5332">EffectResolver</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="462" y1="1133.6094" y2="1133.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="462" y1="1141.6094" y2="1141.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="444" x="13" y="1160.1426">+resolve(card: Card, state: GameState, ruleSet: RuleSet): EffectResult</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="317" x="13" y="1177.752">-draw(state: GameState, amount: int): EffectResult</text>
+        </g>
+        <!--class GameEngine-->
+        <g id="elem_GameEngine">
+            <rect codeLine="9" fill="#F1F1F1" height="941.6875" id="GameEngine" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="429" x="997.5" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="82" x="1171" y="26.5332">GameEngine</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="998.5" x2="1425.5" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="236" x="1003.5" y="53.1426">-MAX_RETRIES_PER_TURN: int = 10</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="303" x="1003.5" y="70.752">-MIN_ACTIONS_PER_MATCH: long = 100_000L</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="205" x="1003.5" y="88.3613">-ACTIONS_PER_POINT: int = 50</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="137" x="1003.5" y="105.9707">-players: List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="1003.5" y="123.5801">-ruleSet: RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="1003.5" y="141.1895">-random: Random</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="291" x="1003.5" y="158.7988">-scoreBoard: ScoreBoard = new ScoreBoard()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="292" x="1003.5" y="176.4082">-validator: RuleValidator = new RuleValidator()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="343" x="1003.5" y="194.0176">-effectResolver: EffectResolver = new EffectResolver()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="382" x="1003.5" y="211.627">-unoCallManager: UnoCallManager = new UnoCallManager()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="338" x="1003.5" y="229.2363">-observers: List&lt;GameObserver&gt; = new ArrayList&lt;&gt;()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="145" x="1003.5" y="246.8457">-drawPile: Deck&lt;Card&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="153" x="1003.5" y="264.4551">-discardPile: DiscardPile</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="180" x="1003.5" y="282.0645">-turnManager: TurnManager</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="1003.5" y="299.6738">-state: GameState</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="133" x="1003.5" y="317.2832">-matchOver: boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="1003.5" y="334.8926">-roundNumber: int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="136" x="1003.5" y="352.502">-matchWinner: Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="125" x="1003.5" y="370.1113">-actionsTaken: long</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="1003.5" y="387.7207">-actionsLimit: long</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="998.5" x2="1425.5" y1="394.7969" y2="394.7969"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="417" x="1003.5" y="413.3301">+GameEngine(players: List&lt;Player&gt;, ruleSet: RuleSet, seed: long)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="331" x="1003.5" y="430.9395">+actionLimit(ruleSet: RuleSet, playerCount: int): long</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="296" x="1003.5" y="448.5488">+addObserver(observer: GameObserver): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="150" x="1003.5" y="466.1582">+getState(): GameState</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="196" x="1003.5" y="483.7676">+getScoreBoard(): ScoreBoard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="156" x="1003.5" y="501.377">+isMatchOver(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="1003.5" y="518.9863">+getRoundNumber(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="169" x="1003.5" y="536.5957">+getMatchWinner(): Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171" x="1003.5" y="554.2051">+getPlayers(): List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="146" x="1003.5" y="571.8145">+getRuleSet(): RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="116" x="1003.5" y="589.4238">+playMatch(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="142" x="1003.5" y="607.0332">+getDrawPileSize(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="158" x="1003.5" y="624.6426">+getDiscardPileSize(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="117" x="1003.5" y="642.252">-playRound(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="1003.5" y="659.8613">-setupRound(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="169" x="1003.5" y="677.4707">-drawOpeningCard(): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="230" x="1003.5" y="695.0801">-applyOpeningCard(first: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="226" x="1003.5" y="712.6895">-requestMove(player: Player): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="1003.5" y="730.2988">-execute(player: Player, move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="214" x="1003.5" y="747.9082">-resolveDraw(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="293" x="1003.5" y="765.5176">-resolvePlay(player: Player, move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="345" x="1003.5" y="783.127">-handleUnoAfterPlay(player: Player, move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227" x="1003.5" y="800.7363">-backToNormal(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="213" x="1003.5" y="818.3457">-finishRound(winner: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="1003.5" y="835.9551">-drawCard(): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="259" x="1003.5" y="853.5645">-drawCards(player: Player, count: int): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="204" x="1003.5" y="871.1738">-syncState(current: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="136" x="1003.5" y="888.7832">-notifyUpdated(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="242" x="1003.5" y="906.3926">-notifyMessage(message: String): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="369" x="1003.5" y="924.002">-notifyGameOver(winner: Player, board: ScoreBoard): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="199" x="1003.5" y="941.6113">-colorLabel(color: Color): String</text>
+        </g>
+        <!--class GameObserver-->
+        <g id="elem_GameObserver">
+            <rect codeLine="64" fill="#F1F1F1" height="96.4375" id="GameObserver" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="402" x="498" y="1097.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="96" x="651" y="1117.0332">GameObserver</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="499" x2="899" y1="1125.1094" y2="1125.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="499" x2="899" y1="1133.1094" y2="1133.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="504" y="1151.6426">~onGameUpdated(state: GameState): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227" x="504" y="1169.252">~onMessage(message: String): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="390" x="504" y="1186.8613">~onGameOver(winner: Player, scoreBoard: ScoreBoard): void</text>
+        </g>
+        <!--class MoveProvider-->
+        <g id="elem_MoveProvider">
+            <rect codeLine="70" fill="#F1F1F1" height="61.2188" id="MoveProvider" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="428" x="1462" y="447.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="86" x="1633" y="467.0332">MoveProvider</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1463" x2="1889" y1="475.1094" y2="475.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1463" x2="1889" y1="483.1094" y2="483.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="416" x="1468" y="501.6426">~getMove(state: GameState, hand: Hand, ruleSet: RuleSet): Move</text>
+        </g>
+        <!--class RuleValidator-->
+        <g id="elem_RuleValidator">
+            <rect codeLine="74" fill="#F1F1F1" height="184.4844" id="RuleValidator" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="554" x="935" y="1053.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="85" x="1169.5" y="1073.0332">RuleValidator</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="936" x2="1488" y1="1081.1094" y2="1081.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="936" x2="1488" y1="1089.1094" y2="1089.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="521" x="941" y="1107.6426">+validateMove(move: Move, state: GameState, hand: Hand, ruleSet: RuleSet): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="542" x="941" y="1125.252">-validatePlayCard(move: Move, state: GameState, hand: Hand, ruleSet: RuleSet): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="328" x="941" y="1142.8613">-requireColorForWild(move: Move, card: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="432" x="941" y="1160.4707">-validateDraw(state: GameState, hand: Hand, ruleSet: RuleSet): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="423" x="941" y="1178.0801">+canPlay(card: Card, state: GameState, ruleSet: RuleSet): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="941" y="1195.6895">-canStackOn(card: Card, top: Card, ruleSet: RuleSet): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="484" x="941" y="1213.2988">-hasPlayableCard(state: GameState, hand: Hand, ruleSet: RuleSet): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="199" x="941" y="1230.9082">-colorLabel(color: Color): String</text>
+        </g>
+        <!--class ScoreCalculator-->
+        <g id="elem_ScoreCalculator">
+            <rect codeLine="85" fill="#F1F1F1" height="78.8281" id="ScoreCalculator" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="358" x="1925" y="438.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101" x="2053.5" y="458.0332">ScoreCalculator</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1926" x2="2282" y1="466.1094" y2="466.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1926" x2="2282" y1="474.1094" y2="474.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="116" x="1931" y="492.6426">-ScoreCalculator()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="346" x="1931" y="510.252">+roundPoints(winner: Player, players: List&lt;Player&gt;): int</text>
+        </g>
+        <!--class TurnManager-->
+        <g id="elem_TurnManager">
+            <rect codeLine="90" fill="#F1F1F1" height="272.5313" id="TurnManager" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="257" x="1524.5" y="1009"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="86" x="1610" y="1028.5332">TurnManager</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1525.5" x2="1780.5" y1="1036.6094" y2="1036.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="137" x="1530.5" y="1055.1426">-players: List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="61" x="1530.5" y="1072.752">-index: int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123" x="1530.5" y="1090.3613">-direction: Direction</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1525.5" x2="1780.5" y1="1097.4375" y2="1097.4375"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="236" x="1530.5" y="1115.9707">+TurnManager(players: List&lt;Player&gt;)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151" x="1530.5" y="1133.5801">+currentPlayer(): Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="94" x="1530.5" y="1151.1895">+getIndex(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="158" x="1530.5" y="1168.7988">+getDirection(): Direction</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="245" x="1530.5" y="1186.4082">+setDirection(direction: Direction): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="100" x="1530.5" y="1204.0176">+reverse(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="163" x="1530.5" y="1221.627">+advance(steps: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="104" x="1530.5" y="1239.2363">+skipNext(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171" x="1530.5" y="1256.8457">+getPlayers(): List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="118" x="1530.5" y="1274.4551">+playerCount(): int</text>
+        </g>
+        <!--class UnoCallManager-->
+        <g id="elem_UnoCallManager">
+            <rect codeLine="107" fill="#F1F1F1" height="219.7031" id="UnoCallManager" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="293" x="1816.5" y="1035.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="105" x="1910.5" y="1055.0332">UnoCallManager</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1817.5" x2="2108.5" y1="1063.1094" y2="1063.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="173" x="1822.5" y="1081.6426">+PENALTY_CARDS: int = 2</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="1822.5" y="1099.252">-declared: Set&lt;Player&gt; = new HashSet&lt;&gt;()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="274" x="1822.5" y="1116.8613">-penalized: Set&lt;Player&gt; = new HashSet&lt;&gt;()</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1817.5" x2="2108.5" y1="1123.9375" y2="1123.9375"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="211" x="1822.5" y="1142.4707">+declareUno(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="281" x="1822.5" y="1160.0801">+hasBeenPenalized(player: Player): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="231" x="1822.5" y="1177.6895">+markPenalized(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="244" x="1822.5" y="1195.2988">+hasDeclared(player: Player): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227" x="1822.5" y="1212.9082">+clearDeclared(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84" x="1822.5" y="1230.5176">+reset(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="134" x="1822.5" y="1248.127">+declaredCount(): int</text>
+        </g>
+        <!--reverse link GameEngine to RuleValidator-->
+        <g id="link_GameEngine_RuleValidator">
+            <path codeLine="121" d="M1212,961.32 C1212,999.89 1212,1023.46 1212,1053.38 " fill="none" id="GameEngine-backto-RuleValidator" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="1212,949.32,1208,955.32,1212,961.32,1216,955.32,1212,949.32" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to EffectResolver-->
+        <g id="link_GameEngine_EffectResolver">
+            <path codeLine="122" d="M987.3723,632.0057 C760.1323,786.7957 426.08,1014.34 291.65,1105.91 " fill="none" id="GameEngine-backto-EffectResolver" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="997.29,625.25,990.0793,625.3219,987.3723,632.0057,994.583,631.9337,997.29,625.25" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to UnoCallManager-->
+        <g id="link_GameEngine_UnoCallManager">
+            <path codeLine="123" d="M1435.6969,942.0893 C1441.6869,947.1893 1438.7,944.31 1445,949 C1573.07,1044.2 1653.9,942.59 1799,1009 C1814.78,1016.22 1830.3,1025.36 1845.12,1035.47 " fill="none" id="GameEngine-backto-UnoCallManager" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="1426.56,934.31,1428.5353,941.2453,1435.6969,942.0893,1433.7215,935.154,1426.56,934.31" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to GameObserver-->
+        <g id="link_GameEngine_GameObserver">
+            <path codeLine="124" d="M990.0836,766.8839 C890.6936,895.8139 790,1026.45 735.24,1097.49 " fill="none" id="GameEngine-backto-GameObserver" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="997.41,757.38,990.5788,759.6898,990.0836,766.8839,996.9148,764.5741,997.41,757.38" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to TurnManager-->
+        <g id="link_GameEngine_TurnManager">
+            <path codeLine="125" d="M1433.377,933.0887 C1439.437,941.8487 1438.76,940.59 1445,949 C1448.85,954.19 1484.06,987.57 1524.44,1025.32 " fill="none" id="GameEngine-backto-TurnManager" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="1426.55,923.22,1426.6739,930.43,1433.377,933.0887,1433.2531,925.8787,1426.55,923.22" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--SRC=[hLVTRo8t47_FNx6Fcn8aMgalw1g90zeWXGy1wRLFo7Y7OB5hKzjBaekkVtizzfgrTqak9_K5xFdoUEOtdbbrOFn892aIcXEb1bfBjYqrJAZWA_OLajxLdcMGK2Pf3bTNLYePxtP0zHAKo4yWazUh9Eb8jqifaLa_6PhVcqHfeg6V_44AME7o9f5b3YlG_MJf5jVzsbYPQsEecqdobBOrII5ARXGPRobzytwX-9W_CWxMf-uhcc7qMp8T_BLPZjVBoNYrMOoNc_N3ScPD9RybF_TYqSbiCnYk9_EP4vqEriExVf8B_cY5UvjUhtSVgOJYY_bajlQcVxMcZpbv0QdwoJrJ-jF2xcwHqGo6fH6UYSAGx3zI51KIFWiRrjLvRQnpU0e8wJKAdqZECgA5T4R_zDjAFA8v3OXosM_crkd5HATOSZ4aUJubd3oYuaEqhnHZebCKMmNoL4S4ipQlQBULta1AycAvjqu9KR5WkS742EZX4-BBnZ1Z2X5NiUeDydGf-TczTRsnKMq036a5qNG_jr7O2f43uJOZ1dVPh2osI3TvFKj-OPmZpMKKoOHg9hXQamDm1vc0UiyAfcjg5ukc1cnw4INjWZ551P0vCnYOpXc5xXXxIjhMSkQ7OGrLddH8bldmfputBZAUR8HFWcKe_0ZQnYkzZeDd6G4OGwmYcwcfZouow_YYuh8ECJ9Ta94nhUECZ7EaaUSs2kcDmh8ctSMHMrTN1wDWRQRnbKOLkl39Ypq881KpRLbRnmDRNGMwFBQe2Dxv4JZZZyCgEaCNbouv7lENaBTZKcd73on8-AS4fQVYv97Yes64a6fB-HceURiR0ZT9OVXEAh9eYnblthRO44BwnwpkpRELWwdwmKw3_BZUbj33Mio4B4Z-jZixnfdQk_0-HTNN27OpofwcMjxGi2AgpAeNJXt8QIab8Bzr2XUQxLuUZkObXIZNZZ45fSnJanRktrI3QQocOfjojigm9kBht9W2QJpuWIeLkP3tP0jvQfVcdlXtxK_1XcYk0d97A4I5RDlYlu8ZpVlUV0dhWupWT-zH6RjuXykTo-j6JY8S5bASpAnHEOdLZsXlJmA8iNvoPtulpXEs6iuZGTm5xQHIzKYmvciqNXfNldEKJuYtY1UtqFjVh6BDCmasjxyB-ONbiU5wqhhWokZo5FMnepkKS5kxFppC1NtJs31oz33daHajZdxvllwUAFI1R7EmCVtXouI-VA1Y75uiJit8GilyZ9XkWvZ6ZTSE20jXmAnQ9N2ngrSlpVdCO3HnvxqvCJAUmVFvdSeCEcpJnycdMfv7Yy3evTd2Ng9wu1ofrM8dU5op7rO78JayjQD2vYNN0dn9mFaFmYvCiXFX5EiTZie_o9wf3kmuWsVTQDllZ031l9CsuzsOL5-ZR2x6iy7z-k_DSB0ShVmW_uiDDnXrYSENmPS_gvfNxuZQ8xMQLaq_DtNuzKEoDbkLRUFPczslOmhYCm1VUDjjoM2gAeWyl2CPs1nLrthNdFdu8_9joJgl2g8a-PWr4n5ygVtKxSQlT9CPVtmqkN4oGwumtB3vDJM32laF]-->
+    </g>
+</svg>

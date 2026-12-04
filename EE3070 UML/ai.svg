@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="528px" preserveAspectRatio="none" style="width:1815px;height:528px;background:#FFFFFF;" version="1.1" viewBox="0 0 1815 528" width="1815px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <!--class AbstractAIStrategy-->
+        <g id="elem_AbstractAIStrategy">
+            <rect codeLine="6" fill="#F1F1F1" height="166.875" id="AbstractAIStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="577" x="619" y="216"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="118" x="848.5" y="235.5332">AbstractAIStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="620" x2="1195" y1="243.6094" y2="243.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="295" x="625" y="262.1426">#validator: RuleValidator = new RuleValidator()</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="620" x2="1195" y1="269.2188" y2="269.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="438" x="625" y="287.752">+decideMove(state: GameState, hand: Hand, ruleSet: RuleSet): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="565" x="625" y="305.3613">#selectCard(playable: List&lt;Card&gt;, state: GameState, hand: Hand, ruleSet: RuleSet): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="488" x="625" y="322.9707">#playableCards(state: GameState, hand: Hand, ruleSet: RuleSet): List&lt;Card&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="272" x="625" y="340.5801">#buildMove(card: Card, hand: Hand): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="298" x="625" y="358.1895">#pickColor(hand: Hand, excluding: Card): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="160" x="625" y="375.7988">#strength(card: Card): int</text>
+        </g>
+        <!--class AggressiveStrategy-->
+        <g id="elem_AggressiveStrategy">
+            <rect codeLine="17" fill="#F1F1F1" height="131.6563" id="AggressiveStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="577" x="7" y="15.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123" x="234" y="35.0332">AggressiveStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="583" y1="43.1094" y2="43.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="583" y1="51.1094" y2="51.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="565" x="13" y="69.6426">#selectCard(playable: List&lt;Card&gt;, state: GameState, hand: Hand, ruleSet: RuleSet): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="425" x="13" y="87.252">-evaluateCard(card: Card, hand: Hand, minOpponentCards: int): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="298" x="13" y="104.8613">#pickColor(hand: Hand, excluding: Card): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="301" x="13" y="122.4707">-countColor(hand: Hand, targetColor: Color): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="312" x="13" y="140.0801">-getMinOpponentHandSize(state: GameState): int</text>
+        </g>
+        <!--class AIStrategy-->
+        <g id="elem_AIStrategy">
+            <rect codeLine="25" fill="#F1F1F1" height="78.8281" id="AIStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="450" x="682.5" y="443"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="66" x="874.5" y="462.5332">AIStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="683.5" x2="1131.5" y1="470.6094" y2="470.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="683.5" x2="1131.5" y1="478.6094" y2="478.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="438" x="688.5" y="497.1426">~decideMove(state: GameState, hand: Hand, ruleSet: RuleSet): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="172" x="688.5" y="514.752">~getStrategyName(): String</text>
+        </g>
+        <!--class DefensiveStrategy-->
+        <g id="elem_DefensiveStrategy">
+            <rect codeLine="30" fill="#F1F1F1" height="114.0469" id="DefensiveStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="577" x="619" y="24.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="116" x="849.5" y="44.0332">DefensiveStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="620" x2="1195" y1="52.1094" y2="52.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="620" x2="1195" y1="60.1094" y2="60.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="565" x="625" y="78.6426">#selectCard(playable: List&lt;Card&gt;, state: GameState, hand: Hand, ruleSet: RuleSet): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="445" x="625" y="96.252">-evaluate(card: Card, hand: Hand, opponentAboutToWin: boolean): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="187" x="625" y="113.8613">#officialPoints(card: Card): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="475" x="625" y="131.4707">-isAnyOpponentCloseToWinning(state: GameState, threshold: int): boolean</text>
+        </g>
+        <!--class RandomStrategy-->
+        <g id="elem_RandomStrategy">
+            <rect codeLine="37" fill="#F1F1F1" height="149.2656" id="RandomStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="577" x="1231" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="1466.5" y="26.5332">RandomStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1232" x2="1807" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="468" x="1237" y="53.1426">-Colors: Color = { Color.RED, Color.YELLOW, Color.GREEN, Color.BLUE }</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="1237" y="70.752">-random: Random</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1232" x2="1807" y1="77.8281" y2="77.8281"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124" x="1237" y="96.3613">+RandomStrategy()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="233" x="1237" y="113.9707">+RandomStrategy(random: Random)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="565" x="1237" y="131.5801">#selectCard(playable: List&lt;Card&gt;, state: GameState, hand: Hand, ruleSet: RuleSet): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="298" x="1237" y="149.1895">#pickColor(hand: Hand, excluding: Card): Color</text>
+        </g>
+        <!--link AbstractAIStrategy to AIStrategy-->
+        <g id="link_AbstractAIStrategy_AIStrategy">
+            <path codeLine="47" d="M907.5,383.06 C907.5,403.94 907.5,407.39 907.5,424.92 " fill="none" id="AbstractAIStrategy-to-AIStrategy" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="none" points="907.5,442.92,913.5,424.92,901.5,424.92,907.5,442.92" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AggressiveStrategy to AbstractAIStrategy-->
+        <g id="link_AggressiveStrategy_AbstractAIStrategy">
+            <path codeLine="48" d="M479.95,147.6 C540.84,169.09 592.4153,187.3016 656.5053,209.9116 " fill="none" id="AggressiveStrategy-to-AbstractAIStrategy" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="673.48,215.9,658.5015,204.2534,654.5092,215.5698,673.48,215.9" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DefensiveStrategy to AbstractAIStrategy-->
+        <g id="link_DefensiveStrategy_AbstractAIStrategy">
+            <path codeLine="49" d="M907.5,138.69 C907.5,162.19 907.5,171.98 907.5,197.74 " fill="none" id="DefensiveStrategy-to-AbstractAIStrategy" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="907.5,215.74,913.5,197.74,901.5,197.74,907.5,215.74" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RandomStrategy to AbstractAIStrategy-->
+        <g id="link_RandomStrategy_AbstractAIStrategy">
+            <path codeLine="50" d="M1311.02,156.08 C1256.47,175.34 1214.2639,190.2294 1158.4739,209.9194 " fill="none" id="RandomStrategy-to-AbstractAIStrategy" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="1141.5,215.91,1160.4707,215.5774,1156.477,204.2614,1141.5,215.91" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--SRC=[nLHBRzim3BxxLmZO9S7iO6TZA-2rHbSWROTaMx6ZB3EsK4Ko93bRbgM_VPGViHqdXmmhTh54clm-laJpp6L1DLqJ9gWnaRMQ9wM5EwRaaly2yixBUGg4SSq4U1vDZDMKsTgSH8qOtItnj91joSuZvCs62fvIgtH85gM0Rwr8FX09FuQwoHGzWW0_RrDWI7QlDZ0n5k52SalNi7HNd-HKfY7vX5-VQ0HOWgtHyJ8DYVDor0O4C7jDTJef1DtIH23Cd1lxtkckV78nilDpo2sSaytb0NOnEB2av2AjCcMegadw4BsC2iwUhvN0IlKPu2SJPSfbLlkwE9sDSzYvs3ZROweQP6Rp7WVQSMczlUSr7Smo3SRm3Gmx-6fb3027eqI72ljqyZvPS_bO54g2h68mLTHDx7zHae2f4f567fRg36fzOtpW2F37VHU5itSFOjJthg1uW5vH1kJeERpyWxb-mN1Qq0Tqdk0lb37PhfSti0BvFrfvjesggLwKgD9-KKzSXYHHIW2LNJFLQiKPf-ApGeKPpoeISHF9xM4WX39GWKbC_qH5ROuZdIkHjbFJK7QLMc1qQZqeKt1uDTKSc6OUS6Fjwjji4T_upVLxF9y_FhNIxIAE7rhXu_nhJFOEK5SaOKDsM793xchx7Uk6djDNNciNlIKiuOcbFvlzlkfDlNTYgmI1CncvUkEXFMTvrBGpPdy0]-->
+    </g>
+</svg>

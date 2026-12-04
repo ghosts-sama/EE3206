@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="1200px" preserveAspectRatio="none" style="width:3016px;height:1200px;background:#FFFFFF;" version="1.1" viewBox="0 0 3016 1200" width="3016px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <!--cluster uno-->
+        <g id="cluster_uno">
+            <path d="M1375.5,16.5 L1403.5,16.5 A3.75,3.75 0 0 1 1406,19 L1413,40.1094 L2870.5,40.1094 A2.5,2.5 0 0 1 2873,42.6094 L2873,957.5 A2.5,2.5 0 0 1 2870.5,960 L1375.5,960 A2.5,2.5 0 0 1 1373,957.5 L1373,19 A2.5,2.5 0 0 1 1375.5,16.5 " fill="none" style="stroke:#000000;stroke-width:1.5;"/>
+            <line style="stroke:#000000;stroke-width:1.5;" x1="1373" x2="1413" y1="40.1094" y2="40.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="27" x="1377" y="33.0332">uno</text>
+        </g>
+        <!--cluster ui-->
+        <g id="cluster_ui">
+            <path d="M1399.5,60.5 L1413.5,60.5 A3.75,3.75 0 0 1 1416,63 L1423,84.1094 L2846.5,84.1094 A2.5,2.5 0 0 1 2849,86.6094 L2849,933.5 A2.5,2.5 0 0 1 2846.5,936 L1399.5,936 A2.5,2.5 0 0 1 1397,933.5 L1397,63 A2.5,2.5 0 0 1 1399.5,60.5 " fill="none" style="stroke:#000000;stroke-width:1.5;"/>
+            <line style="stroke:#000000;stroke-width:1.5;" x1="1397" x2="1423" y1="84.1094" y2="84.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="13" x="1401" y="77.0332">ui</text>
+        </g>
+        <!--class TableSnapshot-->
+        <g id="elem_TableSnapshot">
+            <rect codeLine="107" fill="#F1F1F1" height="270.0156" id="TableSnapshot" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="1419" x="1413.5" y="96.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="49" x="2098.5" y="113.957">«record»</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="96" x="2075" y="131.127">TableSnapshot</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1414.5" x2="2831.5" y1="139.2031" y2="139.2031"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="1419.5" y="157.7363">-turnName : String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="99" x="1419.5" y="175.3457">-topCard : Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="90" x="1419.5" y="192.9551">-colour : Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="144" x="1419.5" y="210.5645">-directionName : String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="1419.5" y="228.1738">-pendingDraw : int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="185" x="1419.5" y="245.7832">-opponents : List&lt;Opponent&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="118" x="1419.5" y="263.3926">-hand : List&lt;Card&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="160" x="1419.5" y="281.002">-playable : List&lt;Boolean&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="1419.5" y="298.6113">-rulesText : String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="133" x="1419.5" y="316.2207">-interactive : boolean</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1414.5" x2="2831.5" y1="323.2969" y2="323.2969"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="1407" x="1419.5" y="341.8301">+TableSnapshot(turnName : String, topCard : Card, colour : Color, directionName : String, pendingDraw : int, opponents : List&lt;Opponent&gt;, hand : List&lt;Card&gt;, playable : List&lt;Boolean&gt;, rulesText : String, interactive : boolean)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="128" x="1419.5" y="359.4395">+canDraw():boolean</text>
+        </g>
+        <!--class Opponent-->
+        <g id="elem_Opponent">
+            <rect codeLine="123" fill="#F1F1F1" height="111.5313" id="Opponent" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="173" x="2036.5" y="808"/>
+            <text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="49" x="2098.5" y="825.457">«record»</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="167" x="2039.5" y="842.627">TableSnapshot::Opponent</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2037.5" x2="2208.5" y1="850.7031" y2="850.7031"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="89" x="2042.5" y="869.2363">-name : String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="67" x="2042.5" y="886.8457">-cards : int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="113" x="2042.5" y="904.4551">-current : boolean</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2037.5" x2="2208.5" y1="911.5313" y2="911.5313"/>
+        </g>
+        <!--class GameLauncher-->
+        <g id="elem_GameLauncher">
+            <rect codeLine="9" fill="#F1F1F1" height="78.8281" id="GameLauncher" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="175" x="293.5" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98" x="332" y="211.5332">GameLauncher</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="294.5" x2="467.5" y1="219.6094" y2="219.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="294.5" x2="467.5" y1="227.6094" y2="227.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="113" x="299.5" y="246.1426">-GameLauncher()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="163" x="299.5" y="263.752">+main(args: String[]): void</text>
+        </g>
+        <!--class GamePanel-->
+        <g id="elem_GamePanel">
+            <rect codeLine="14" fill="#F1F1F1" height="659.9375" id="GamePanel" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="486" x="7" y="534"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="74" x="213" y="553.5332">GamePanel</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="492" y1="561.6094" y2="561.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="151" x="13" y="580.1426">-CARD_WIDTH: int = 84</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="165" x="13" y="597.752">-CARD_HEIGHT: int = 100</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="385" x="13" y="615.3613">-topCard: JLabel = new JLabel("-", SwingConstants.CENTER)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="289" x="13" y="632.9707">-colourLabel: JLabel = new JLabel("Colour: -")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="318" x="13" y="650.5801">-directionLabel: JLabel = new JLabel("Direction: -")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="348" x="13" y="668.1895">-pendingLabel: JLabel = new JLabel("Pending draw: 0")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="263" x="13" y="685.7988">-turnLabel: JLabel = new JLabel("Turn: -")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="285" x="13" y="703.4082">-handTitle: JLabel = new JLabel("Your hand")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="230" x="13" y="721.0176">-rulesLabel: JLabel = new JLabel(" ")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="219" x="13" y="738.627">-opponents: JPanel = new JPanel()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="213" x="13" y="756.2363">-log: JTextArea = new JTextArea()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="474" x="13" y="773.8457">-handPanel: JPanel = new JPanel(new FlowLayout(FlowLayout.LEFT, 8, 8))</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="275" x="13" y="791.4551">-drawButton: JButton = new JButton("Draw")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="294" x="13" y="809.0645">-unoButton: JButton = new JButton("Call UNO")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="304" x="13" y="826.6738">-quitButton: JButton = new JButton("Quit Match")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="270" x="13" y="844.2832">-moveSink: Consumer&lt;Move&gt; = move -&gt; {}</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="167" x="13" y="861.8926">-snapshot: TableSnapshot</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="13" y="879.502">-interactive: boolean</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8" x2="492" y1="886.5781" y2="886.5781"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="203" x="13" y="905.1113">+GamePanel(onQuit: Runnable)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="409" x="13" y="922.7207">-bindKey(key: String, actionName: String, action: Runnable): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="249" x="13" y="940.3301">-field(title: String, value: JLabel): JPanel</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="280" x="13" y="957.9395">+setMoveSink(sink: Consumer&lt;Move&gt;): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="256" x="13" y="975.5488">+render(snapshot: TableSnapshot): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="226" x="13" y="993.1582">+appendLog(message: String): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="107" x="13" y="1010.7676">+clearLog(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="324" x="13" y="1028.377">-rebuildOpponents(snapshot: TableSnapshot): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="287" x="13" y="1045.9863">-rebuildHand(snapshot: TableSnapshot): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="326" x="13" y="1063.5957">-cardButton(card: Card, playable: boolean): JButton</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="193" x="13" y="1081.2051">-chooseCard(card: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="175" x="13" y="1098.8145">-playCardAt(index: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="121" x="13" y="1116.4238">-askColour(): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="166" x="13" y="1134.0332">-submit(move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="141" x="13" y="1151.6426">-updateButtons(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="231" x="13" y="1169.252">-colorOf(color: Color): java.awt.Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="178" x="13" y="1186.8613">-labelOf(color: Color): String</text>
+        </g>
+        <!--class MenuPanel-->
+        <g id="elem_MenuPanel">
+            <rect codeLine="53" fill="#F1F1F1" height="114.0469" id="MenuPanel" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="464" x="528" y="807"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="71" x="724.5" y="826.5332">MenuPanel</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="529" x2="991" y1="834.6094" y2="834.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="534" y="853.1426">-BUTTON_WIDTH: int = 240</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="174" x="534" y="870.752">-BUTTON_HEIGHT: int = 38</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="529" x2="991" y1="877.8281" y2="877.8281"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="452" x="534" y="896.3613">+MenuPanel(onStart: Runnable, onRules: Runnable, onQuit: Runnable)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="292" x="534" y="913.9707">-button(text: String, action: Runnable): JButton</text>
+        </g>
+        <!--class RulesPanel-->
+        <g id="elem_RulesPanel">
+            <rect codeLine="61" fill="#F1F1F1" height="184.4844" id="RulesPanel" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="329" x="1027.5" y="772"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="72" x="1156" y="791.5332">RulesPanel</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1028.5" x2="1355.5" y1="799.6094" y2="799.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="1033.5" y="818.1426">-ruleSet: RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="1033.5" y="835.752">-handSize: JSpinner</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="142" x="1033.5" y="853.3613">-targetScore: JSpinner</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="134" x="1033.5" y="870.9707">-stacking: JCheckBox</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="1033.5" y="888.5801">-fourOnTwo: JCheckBox</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="141" x="1033.5" y="906.1895">-forcePlay: JCheckBox</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1028.5" x2="1355.5" y1="913.2656" y2="913.2656"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="317" x="1033.5" y="931.7988">+RulesPanel(ruleSet: RuleSet, onBack: Runnable)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="1033.5" y="949.4082">-apply(): void</text>
+        </g>
+        <!--class SwingUI-->
+        <g id="elem_SwingUI">
+            <rect codeLine="73" fill="#F1F1F1" height="448.625" id="SwingUI" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="512" x="504" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49" x="735.5" y="26.5332">SwingUI</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="505" x2="1015" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="255" x="510" y="53.1426">-QUIT_MARKER: Move = Move.callUno()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="254" x="510" y="70.752">-layout: CardLayout = new CardLayout()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="215" x="510" y="88.3613">-root: JPanel = new JPanel(layout)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="155" x="510" y="105.9707">-menuPanel: MenuPanel</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="510" y="123.5801">-rulesPanel: RulesPanel</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="158" x="510" y="141.1895">-gamePanel: GamePanel</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="460" x="510" y="158.7988">-pendingMoves: BlockingQueue&lt;Move&gt; = new LinkedBlockingQueue&lt;&gt;()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="292" x="510" y="176.4082">-validator: RuleValidator = new RuleValidator()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="213" x="510" y="194.0176">-ruleSet: RuleSet = new RuleSet()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="138" x="510" y="211.627">-engine: GameEngine</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="140" x="510" y="229.2363">-human: HumanPlayer</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="155" x="510" y="246.8457">-matchRunning: boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="159" x="510" y="264.4551">-awaitingHuman: boolean</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="505" x2="1015" y1="271.5313" y2="271.5313"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="67" x="510" y="290.0645">+SwingUI()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="510" y="307.6738">-startMatch(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="510" y="325.2832">-runMatch(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="143" x="510" y="342.8926">-abandonMatch(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="200" x="510" y="360.502">-submitMove(move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="416" x="510" y="378.1113">+getMove(state: GameState, hand: Hand, ruleSet: RuleSet): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="510" y="395.7207">+onGameUpdated(state: GameState): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="500" x="510" y="413.3301">-snapshot(state: GameState, hand: Hand, interactive: boolean): TableSnapshot</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227" x="510" y="430.9395">+onMessage(message: String): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="390" x="510" y="448.5488">+onGameOver(winner: Player, scoreBoard: ScoreBoard): void</text>
+        </g>
+        <!--class QuitSignal-->
+        <g id="elem_QuitSignal">
+            <rect codeLine="100" fill="#F1F1F1" height="78.8281" id="QuitSignal" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="188" x="1110" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="65" x="1171.5" y="211.5332">QuitSignal</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1111" x2="1297" y1="219.6094" y2="219.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="1116" y="238.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1111" x2="1297" y1="245.2188" y2="245.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="1116" y="263.752">~QuitSignal()</text>
+        </g>
+        <!--class Card-->
+        <g id="elem_Card">
+            <rect fill="#F1F1F1" height="43.6094" id="Card" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="37" x="2889.5" y="842"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="31" x="2892.5" y="861.5332">Card</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2890.5" x2="2925.5" y1="869.6094" y2="869.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2890.5" x2="2925.5" y1="877.6094" y2="877.6094"/>
+        </g>
+        <!--class Color-->
+        <g id="elem_Color">
+            <rect fill="#F1F1F1" height="43.6094" id="Color" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="40" x="2962" y="842"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="34" x="2965" y="861.5332">Color</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2963" x2="3001" y1="869.6094" y2="869.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2963" x2="3001" y1="877.6094" y2="877.6094"/>
+        </g>
+        <!--reverse link TableSnapshot to Opponent-->
+        <g id="link_TableSnapshot_Opponent">
+            <path codeLine="129" d="M2111.9344,382.5877 C2109.4844,421.1077 2108.22,447.21 2107,486 C2103.39,600.42 2112.17,734.3 2118.1,807.76 " fill="none" id="TableSnapshot-backto-Opponent" style="stroke:#181818;stroke-width:1.0;"/>
+            <ellipse cx="2112.4422" cy="374.6039" fill="#FFFFFF" rx="8" ry="8" style="stroke:#181818;stroke-width:1.0;"/>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="2111.9344" x2="2112.95" y1="382.5877" y2="366.62"/>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="2104.4583" x2="2120.4261" y1="374.0961" y2="375.1117"/>
+        </g>
+        <!--reverse link TableSnapshot to Opponent-->
+        <g id="link_TableSnapshot_Opponent">
+            <path codeLine="130" d="M2123,378.6 C2123,515.63 2123,709.79 2123,807.65 " fill="none" id="TableSnapshot-backto-Opponent-1" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="2123,366.6,2119,372.6,2123,378.6,2127,372.6,2123,366.6" style="stroke:#181818;stroke-width:1.0;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="60" x="2124" y="500.4951">opponents</text>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="2101.7188" y="796.9528">0..*</text>
+        </g>
+        <!--link TableSnapshot to Card-->
+        <g id="link_TableSnapshot_Card">
+            <path codeLine="133" d="M2279.24,366.71 C2348.51,418.65 2433.77,472.97 2520,504 C2589.08,528.85 2794.89,484.38 2849,534 C2938.17,615.77 2922.1687,776.6539 2912.8087,835.7439 " fill="none" id="TableSnapshot-to-Card" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="2911.87,841.67,2917.2288,833.4066,2912.6523,836.7316,2909.3273,832.155,2911.87,841.67" style="stroke:#181818;stroke-width:1.0;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="45" x="2521" y="500.4951">topCard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="2904.9694" y="831.1137">1</text>
+        </g>
+        <!--link TableSnapshot to Card-->
+        <g id="link_TableSnapshot_Card">
+            <path codeLine="134" d="M2632.6,366.57 C2714.94,408.34 2791.8,462.88 2849,534 C2924.28,627.61 2916.9964,778.9707 2911.2264,835.7707 " fill="none" id="TableSnapshot-to-Card-1" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="2910.62,841.74,2915.5091,833.1903,2911.1253,836.7656,2907.5501,832.3818,2910.62,841.74" style="stroke:#181818;stroke-width:1.0;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="28" x="2822" y="500.4951">hand</text>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="2914.0116" y="831.2025">0..*</text>
+        </g>
+        <!--link TableSnapshot to Color-->
+        <g id="link_TableSnapshot_Color">
+            <path codeLine="135" d="M2756.25,366.74 C2830.66,408.38 2896.77,462.83 2944,534 C3009.65,632.93 2995.0122,780.3982 2986.5522,836.0182 " fill="none" id="TableSnapshot-to-Color" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="2985.65,841.95,2990.9579,833.6538,2986.4019,837.0069,2983.0488,832.4508,2985.65,841.95" style="stroke:#181818;stroke-width:1.0;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="35" x="2917" y="500.4951">colour</text>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="2978.6922" y="831.0979">1</text>
+        </g>
+        <!--reverse link SwingUI to MenuPanel-->
+        <g id="link_SwingUI_MenuPanel">
+            <path codeLine="138" d="M760,468.12 C760,593.65 760,728.41 760,806.82 " fill="none" id="SwingUI-backto-MenuPanel" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="760,456.12,756,462.12,760,468.12,764,462.12,760,456.12" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to RulesPanel-->
+        <g id="link_SwingUI_RulesPanel">
+            <path codeLine="139" d="M959.5617,465.7298 C979.4117,491.4498 991.39,508.21 1009,534 C1061.51,610.92 1112.26,704.15 1146.95,771.69 " fill="none" id="SwingUI-backto-RulesPanel" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="952.23,456.23,952.7292,463.4238,959.5617,465.7298,959.0624,458.536,952.23,456.23" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to GamePanel-->
+        <g id="link_SwingUI_GamePanel">
+            <path codeLine="140" d="M565.7866,465.6174 C544.3166,491.7174 530.43,508.76 510,534 C504.39,540.93 498.72,547.95 493.01,555.04 " fill="none" id="SwingUI-backto-GamePanel" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="573.41,456.35,566.5092,458.4426,565.7866,465.6174,572.6874,463.5248,573.41,456.35" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--SRC=[ZLPjR-8u4FxEhx3u5BO1iNVxeOgwbGfb5tQXxJQmfzFfj3A95tmDDkSuq5xL- -qtOyT982azgIhE-9dnU5wUSVh0nPOgkY5HGjFqIcl5bvbcaqYAaF_3IB-rvZ4Z4LTHmbejWoAVwOPDQIQYDLFakKL8johnEY0vUqurrJnw8HlAXKVLAWr82DR5wey_Em7PIHwtNge6xwXWYRLMw0wlxgz__3Qvdey3meKc7ydvXpfWF9fy7iyTuds_Zn0jjqEgue1ycT8b6Fv81Dld7rwxs_P9k0TdXbA0BQ7Jtd1qCn_Te-_TI2OoKmRwYlxG80BIRHk5c2iMQIx5APrh1ohKjap4uCCffJiB8R6Y-u3qhPxErCcJvh1V7BAc8fvpdR1NmB_3HGY2B5nb2KjF6ISM9xTRAHW43c0sTJdCV9WQw2Po1RjpzgYl5ACEuBwzmZsZqcm7bvyIkP_I9vbfhrpsfgDFSv-Smr_7vW0YDCYqnlX-iGjdodv11W1YlS-4V0Cxf4b25ZUt5lztnlKR2jy0GcPKHskhif4x5dBn412iiMp3rCKCH9UWXrkaUqcUNn2O2hfDrr87P4wN2GlpJzo2YcQAGj7i87jBAHD61Sgxs655qtXIuE41kS-4G1Fc_2KNyLVsv3sm9zTvFg6c06z0yrXMqSwx4spyv2o9FMshn-5tDCcAOkgujA57ATEp_DPUsd3rqlAPWhe6gdZbxXKWtMANJENAsx0qfQl2aGe6g8agX5HSLsoPyII-TMNwzb5EPGmL-J_G4R1Bdll840tIZK-s2Nr2ZI9VdQ9YZDPQofGXjA9LiOhgABhI7kIFFHfMg-pJzC5o3zuLLygKKBRSSErXNGK4GrtHoBOnrSnwa5OZX2odRdzwvZSt1jj_qHtjqRtk5TOJJ7GTQDDGalYCYQo9n0UB-Vpsvf36V_dGRy8SClclvqMj5xQXraDDLQNOVIB5FPBMeQYf8sosDF3FoUftwIfkPinNheOS6J9ZtYmSZ-741FLmouLW9dJWwehfC9BgQ0Ck7i7iHNuShbdqC92Ffk4WixTYlfSrkOhO7TJ6aTm4ftJFE_OC8p60auuY0KsLF7crCMmcuc9obBzlYydyn-pg_kletXONf0P_UX5Gv4B8dEiDAzjwjWoT4sGfi40biQkQkDwQiEJfyXsKPLLCftoZl3Rkh1mR1kLheZ9ZqM6ea44YJTY_PInZ1H-Z3rFWAnOVxbzQZu7mEFGGrZwU-Trzvfe7Cg_JL20L97nP31ChBfZrTcJMfeoo3OLg7ECFvjjMomR72cRGL4nb4D0zvHg4OwjsF2BoXDe3K-mRCw0EU38JDHbTGZ7BkjpI34QjaMhELfR_FQoS_6OXBdtple1RmN-V70UdO-sW0IbGPs4OAwwPgNgIy_4RHpNDpqvzpiAvCpjSJWmPwzlj3gRMthHnG6o2V99YVm-auVEmMDVQ2oafv2j1ZnaoPOhJv3jJAL3HOd8Ta4J2cm_UibENodzBPSWccDn2LuEZf0rFcLx6syQaFUVWUkJY0fwTKiMNbmO2zWY-7_4DG0eIp-NspKni5-T2-nWcvRH1OV7WRJAJjno-jeZXybnUF1b1EkMfld33-J87OEhS7dhWv6wckhs1pQJRDgI0hyfZHohf9zNco6CAIJsCbLSBZ7yK4_ye7FuhaV3hGV1FtD-lNzr_zTP-muNzvhjsx2qZAj0FQEKo1b12hbxQ1q480kTMcz2Kk8-cEX8DoSTNJNgGzYXJ2WrKCs1EFwpJiswtEAos-Guss_rUxrsxT2We0ueDSQZGXUTr-tsRvBdBizW4ibPp7ARXDKkORu3O0cYrMcvQec_baAfAAnEgAYxcqty0]-->
+    </g>
+</svg>

@@ -1,0 +1,1386 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="3832px" preserveAspectRatio="none" style="width:10126px;height:3832px;background:#FFFFFF;" version="1.1" viewBox="0 0 10126 3832" width="10126px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <!--class AbstractAIStrategy-->
+        <g id="elem_AbstractAIStrategy">
+            <rect codeLine="9" fill="#F1F1F1" height="166.875" id="AbstractAIStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="577" x="818" y="903.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="118" x="1047.5" y="923.0332">AbstractAIStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="819" x2="1394" y1="931.1094" y2="931.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="295" x="824" y="949.6426">#validator: RuleValidator = new RuleValidator()</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="819" x2="1394" y1="956.7188" y2="956.7188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="438" x="824" y="975.252">+decideMove(state: GameState, hand: Hand, ruleSet: RuleSet): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="565" x="824" y="992.8613">#selectCard(playable: List&lt;Card&gt;, state: GameState, hand: Hand, ruleSet: RuleSet): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="488" x="824" y="1010.4707">#playableCards(state: GameState, hand: Hand, ruleSet: RuleSet): List&lt;Card&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="272" x="824" y="1028.0801">#buildMove(card: Card, hand: Hand): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="298" x="824" y="1045.6895">#pickColor(hand: Hand, excluding: Card): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="160" x="824" y="1063.2988">#strength(card: Card): int</text>
+        </g>
+        <!--class AggressiveStrategy-->
+        <g id="elem_AggressiveStrategy">
+            <rect codeLine="20" fill="#F1F1F1" height="131.6563" id="AggressiveStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="577" x="1231" y="165.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123" x="1458" y="185.0332">AggressiveStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1232" x2="1807" y1="193.1094" y2="193.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1232" x2="1807" y1="201.1094" y2="201.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="565" x="1237" y="219.6426">#selectCard(playable: List&lt;Card&gt;, state: GameState, hand: Hand, ruleSet: RuleSet): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="425" x="1237" y="237.252">-evaluateCard(card: Card, hand: Hand, minOpponentCards: int): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="298" x="1237" y="254.8613">#pickColor(hand: Hand, excluding: Card): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="301" x="1237" y="272.4707">-countColor(hand: Hand, targetColor: Color): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="312" x="1237" y="290.0801">-getMinOpponentHandSize(state: GameState): int</text>
+        </g>
+        <!--class AIStrategy-->
+        <g id="elem_AIStrategy">
+            <rect codeLine="28" fill="#F1F1F1" height="78.8281" id="AIStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="450" x="1246.5" y="1615"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="66" x="1438.5" y="1634.5332">AIStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1247.5" x2="1695.5" y1="1642.6094" y2="1642.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1247.5" x2="1695.5" y1="1650.6094" y2="1650.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="438" x="1252.5" y="1669.1426">~decideMove(state: GameState, hand: Hand, ruleSet: RuleSet): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="172" x="1252.5" y="1686.752">~getStrategyName(): String</text>
+        </g>
+        <!--class DefensiveStrategy-->
+        <g id="elem_DefensiveStrategy">
+            <rect codeLine="33" fill="#F1F1F1" height="114.0469" id="DefensiveStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="577" x="619" y="174.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="116" x="849.5" y="194.0332">DefensiveStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="620" x2="1195" y1="202.1094" y2="202.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="620" x2="1195" y1="210.1094" y2="210.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="565" x="625" y="228.6426">#selectCard(playable: List&lt;Card&gt;, state: GameState, hand: Hand, ruleSet: RuleSet): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="445" x="625" y="246.252">-evaluate(card: Card, hand: Hand, opponentAboutToWin: boolean): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="187" x="625" y="263.8613">#officialPoints(card: Card): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="475" x="625" y="281.4707">-isAnyOpponentCloseToWinning(state: GameState, threshold: int): boolean</text>
+        </g>
+        <!--class RandomStrategy-->
+        <g id="elem_RandomStrategy">
+            <rect codeLine="40" fill="#F1F1F1" height="149.2656" id="RandomStrategy" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="577" x="7" y="157"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="242.5" y="176.5332">RandomStrategy</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="583" y1="184.6094" y2="184.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="468" x="13" y="203.1426">-Colors: Color = { Color.RED, Color.YELLOW, Color.GREEN, Color.BLUE }</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="13" y="220.752">-random: Random</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8" x2="583" y1="227.8281" y2="227.8281"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124" x="13" y="246.3613">+RandomStrategy()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="233" x="13" y="263.9707">+RandomStrategy(random: Random)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="565" x="13" y="281.5801">#selectCard(playable: List&lt;Card&gt;, state: GameState, hand: Hand, ruleSet: RuleSet): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="298" x="13" y="299.1895">#pickColor(hand: Hand, excluding: Card): Color</text>
+        </g>
+        <!--class GameConfig-->
+        <g id="elem_GameConfig">
+            <rect codeLine="50" fill="#F1F1F1" height="166.875" id="GameConfig" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="583" x="1528" y="2623.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="79" x="1780" y="2643.0332">GameConfig</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1529" x2="2110" y1="2651.1094" y2="2651.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="1534" y="2669.6426">-ruleSet: RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="170" x="1534" y="2687.252">-playerNames: List&lt;String&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="195" x="1534" y="2704.8613">-aiStrategyNames: List&lt;String&gt;</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1529" x2="2110" y1="2711.9375" y2="2711.9375"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="571" x="1534" y="2730.4707">+GameConfig(ruleSet: RuleSet, playerNames: List&lt;String&gt;, aiStrategyNames: List&lt;String&gt;)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="146" x="1534" y="2748.0801">+getRuleSet(): RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="204" x="1534" y="2765.6895">+getPlayerNames(): List&lt;String&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="229" x="1534" y="2783.2988">+getAiStrategyNames(): List&lt;String&gt;</text>
+        </g>
+        <!--class RuleSet-->
+        <g id="elem_RuleSet">
+            <rect codeLine="61" fill="#F1F1F1" height="431.0156" id="RuleSet" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="814" x="1899.5" y="3097"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="50" x="2281.5" y="3116.5332">RuleSet</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1900.5" x2="2712.5" y1="3124.6094" y2="3124.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="143" x="1905.5" y="3143.1426">-initialHandSize: int = 7</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="142" x="1905.5" y="3160.752">-targetScore: int = 500</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="190" x="1905.5" y="3178.3613">-allowStacking: boolean = true</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="280" x="1905.5" y="3195.9707">-allowDrawFourOnDrawTwo: boolean = false</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="169" x="1905.5" y="3213.5801">-forcePlay: boolean = false</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1900.5" x2="2712.5" y1="3220.6563" y2="3220.6563"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="68" x="1905.5" y="3239.1895">+RuleSet()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="802" x="1905.5" y="3256.7988">+RuleSet(initialHandSize: int, targetScore: int, allowStacking: boolean, allowDrawFourOnDrawTwo: boolean, forcePlay: boolean)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="1905.5" y="3274.4082">+getInitialHandSize(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="276" x="1905.5" y="3292.0176">+setInitialHandSize(initialHandSize: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="235" x="1905.5" y="3309.627">-validateInitialHandSize(value: int): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="140" x="1905.5" y="3327.2363">+getTargetScore(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="247" x="1905.5" y="3344.8457">+setTargetScore(targetScore: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="223" x="1905.5" y="3362.4551">-validateTargetScore(value: int): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="173" x="1905.5" y="3380.0645">+isAllowStacking(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="301" x="1905.5" y="3397.6738">+setAllowStacking(allowStacking: boolean): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="258" x="1905.5" y="3415.2832">+isAllowDrawFourOnDrawTwo(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="471" x="1905.5" y="3432.8926">+setAllowDrawFourOnDrawTwo(allowDrawFourOnDrawTwo: boolean): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151" x="1905.5" y="3450.502">+isForcePlay(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="253" x="1905.5" y="3468.1113">+setForcePlay(forcePlay: boolean): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101" x="1905.5" y="3485.7207">+validate(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="117" x="1905.5" y="3503.3301">+describe(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="1905.5" y="3520.9395">+toString(): String</text>
+        </g>
+        <!--class EffectResolver-->
+        <g id="elem_EffectResolver">
+            <rect codeLine="87" fill="#F1F1F1" height="78.8281" id="EffectResolver" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="456" x="4568.5" y="1615"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="92" x="4750.5" y="1634.5332">EffectResolver</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="4569.5" x2="5023.5" y1="1642.6094" y2="1642.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="4569.5" x2="5023.5" y1="1650.6094" y2="1650.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="444" x="4574.5" y="1669.1426">+resolve(card: Card, state: GameState, ruleSet: RuleSet): EffectResult</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="317" x="4574.5" y="1686.752">-draw(state: GameState, amount: int): EffectResult</text>
+        </g>
+        <!--class GameEngine-->
+        <g id="elem_GameEngine">
+            <rect codeLine="92" fill="#F1F1F1" height="941.6875" id="GameEngine" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="429" x="3899" y="516"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="82" x="4072.5" y="535.5332">GameEngine</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="3900" x2="4327" y1="543.6094" y2="543.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="236" x="3905" y="562.1426">-MAX_RETRIES_PER_TURN: int = 10</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="303" x="3905" y="579.752">-MIN_ACTIONS_PER_MATCH: long = 100_000L</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="205" x="3905" y="597.3613">-ACTIONS_PER_POINT: int = 50</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="137" x="3905" y="614.9707">-players: List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="3905" y="632.5801">-ruleSet: RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="3905" y="650.1895">-random: Random</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="291" x="3905" y="667.7988">-scoreBoard: ScoreBoard = new ScoreBoard()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="292" x="3905" y="685.4082">-validator: RuleValidator = new RuleValidator()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="343" x="3905" y="703.0176">-effectResolver: EffectResolver = new EffectResolver()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="382" x="3905" y="720.627">-unoCallManager: UnoCallManager = new UnoCallManager()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="338" x="3905" y="738.2363">-observers: List&lt;GameObserver&gt; = new ArrayList&lt;&gt;()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="145" x="3905" y="755.8457">-drawPile: Deck&lt;Card&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="153" x="3905" y="773.4551">-discardPile: DiscardPile</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="180" x="3905" y="791.0645">-turnManager: TurnManager</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="3905" y="808.6738">-state: GameState</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="133" x="3905" y="826.2832">-matchOver: boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="3905" y="843.8926">-roundNumber: int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="136" x="3905" y="861.502">-matchWinner: Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="125" x="3905" y="879.1113">-actionsTaken: long</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="3905" y="896.7207">-actionsLimit: long</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="3900" x2="4327" y1="903.7969" y2="903.7969"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="417" x="3905" y="922.3301">+GameEngine(players: List&lt;Player&gt;, ruleSet: RuleSet, seed: long)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="331" x="3905" y="939.9395">+actionLimit(ruleSet: RuleSet, playerCount: int): long</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="296" x="3905" y="957.5488">+addObserver(observer: GameObserver): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="150" x="3905" y="975.1582">+getState(): GameState</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="196" x="3905" y="992.7676">+getScoreBoard(): ScoreBoard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="156" x="3905" y="1010.377">+isMatchOver(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="3905" y="1027.9863">+getRoundNumber(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="169" x="3905" y="1045.5957">+getMatchWinner(): Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171" x="3905" y="1063.2051">+getPlayers(): List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="146" x="3905" y="1080.8145">+getRuleSet(): RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="116" x="3905" y="1098.4238">+playMatch(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="142" x="3905" y="1116.0332">+getDrawPileSize(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="158" x="3905" y="1133.6426">+getDiscardPileSize(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="117" x="3905" y="1151.252">-playRound(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="3905" y="1168.8613">-setupRound(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="169" x="3905" y="1186.4707">-drawOpeningCard(): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="230" x="3905" y="1204.0801">-applyOpeningCard(first: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="226" x="3905" y="1221.6895">-requestMove(player: Player): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="3905" y="1239.2988">-execute(player: Player, move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="214" x="3905" y="1256.9082">-resolveDraw(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="293" x="3905" y="1274.5176">-resolvePlay(player: Player, move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="345" x="3905" y="1292.127">-handleUnoAfterPlay(player: Player, move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227" x="3905" y="1309.7363">-backToNormal(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="213" x="3905" y="1327.3457">-finishRound(winner: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="3905" y="1344.9551">-drawCard(): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="259" x="3905" y="1362.5645">-drawCards(player: Player, count: int): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="204" x="3905" y="1380.1738">-syncState(current: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="136" x="3905" y="1397.7832">-notifyUpdated(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="242" x="3905" y="1415.3926">-notifyMessage(message: String): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="369" x="3905" y="1433.002">-notifyGameOver(winner: Player, board: ScoreBoard): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="199" x="3905" y="1450.6113">-colorLabel(color: Color): String</text>
+        </g>
+        <!--class GameObserver-->
+        <g id="elem_GameObserver">
+            <rect codeLine="147" fill="#F1F1F1" height="96.4375" id="GameObserver" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="402" x="2888.5" y="1606.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="96" x="3041.5" y="1626.0332">GameObserver</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2889.5" x2="3289.5" y1="1634.1094" y2="1634.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2889.5" x2="3289.5" y1="1642.1094" y2="1642.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="2894.5" y="1660.6426">~onGameUpdated(state: GameState): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227" x="2894.5" y="1678.252">~onMessage(message: String): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="390" x="2894.5" y="1695.8613">~onGameOver(winner: Player, scoreBoard: ScoreBoard): void</text>
+        </g>
+        <!--class MoveProvider-->
+        <g id="elem_MoveProvider">
+            <rect codeLine="153" fill="#F1F1F1" height="61.2188" id="MoveProvider" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="428" x="5130.5" y="1624"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="86" x="5301.5" y="1643.5332">MoveProvider</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="5131.5" x2="5557.5" y1="1651.6094" y2="1651.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="5131.5" x2="5557.5" y1="1659.6094" y2="1659.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="416" x="5136.5" y="1678.1426">~getMove(state: GameState, hand: Hand, ruleSet: RuleSet): Move</text>
+        </g>
+        <!--class RuleValidator-->
+        <g id="elem_RuleValidator">
+            <rect codeLine="157" fill="#F1F1F1" height="184.4844" id="RuleValidator" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="554" x="1731.5" y="1562.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="85" x="1966" y="1582.0332">RuleValidator</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1732.5" x2="2284.5" y1="1590.1094" y2="1590.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1732.5" x2="2284.5" y1="1598.1094" y2="1598.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="521" x="1737.5" y="1616.6426">+validateMove(move: Move, state: GameState, hand: Hand, ruleSet: RuleSet): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="542" x="1737.5" y="1634.252">-validatePlayCard(move: Move, state: GameState, hand: Hand, ruleSet: RuleSet): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="328" x="1737.5" y="1651.8613">-requireColorForWild(move: Move, card: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="432" x="1737.5" y="1669.4707">-validateDraw(state: GameState, hand: Hand, ruleSet: RuleSet): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="423" x="1737.5" y="1687.0801">+canPlay(card: Card, state: GameState, ruleSet: RuleSet): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="1737.5" y="1704.6895">-canStackOn(card: Card, top: Card, ruleSet: RuleSet): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="484" x="1737.5" y="1722.2988">-hasPlayableCard(state: GameState, hand: Hand, ruleSet: RuleSet): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="199" x="1737.5" y="1739.9082">-colorLabel(color: Color): String</text>
+        </g>
+        <!--class ScoreCalculator-->
+        <g id="elem_ScoreCalculator">
+            <rect codeLine="168" fill="#F1F1F1" height="78.8281" id="ScoreCalculator" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="358" x="3074.5" y="2044.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101" x="3203" y="2064.0332">ScoreCalculator</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="3075.5" x2="3431.5" y1="2072.1094" y2="2072.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="3075.5" x2="3431.5" y1="2080.1094" y2="2080.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="116" x="3080.5" y="2098.6426">-ScoreCalculator()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="346" x="3080.5" y="2116.252">+roundPoints(winner: Player, players: List&lt;Player&gt;): int</text>
+        </g>
+        <!--class TurnManager-->
+        <g id="elem_TurnManager">
+            <rect codeLine="173" fill="#F1F1F1" height="272.5313" id="TurnManager" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="257" x="3992" y="1518"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="86" x="4077.5" y="1537.5332">TurnManager</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="3993" x2="4248" y1="1545.6094" y2="1545.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="137" x="3998" y="1564.1426">-players: List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="61" x="3998" y="1581.752">-index: int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123" x="3998" y="1599.3613">-direction: Direction</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="3993" x2="4248" y1="1606.4375" y2="1606.4375"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="236" x="3998" y="1624.9707">+TurnManager(players: List&lt;Player&gt;)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151" x="3998" y="1642.5801">+currentPlayer(): Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="94" x="3998" y="1660.1895">+getIndex(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="158" x="3998" y="1677.7988">+getDirection(): Direction</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="245" x="3998" y="1695.4082">+setDirection(direction: Direction): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="100" x="3998" y="1713.0176">+reverse(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="163" x="3998" y="1730.627">+advance(steps: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="104" x="3998" y="1748.2363">+skipNext(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171" x="3998" y="1765.8457">+getPlayers(): List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="118" x="3998" y="1783.4551">+playerCount(): int</text>
+        </g>
+        <!--class UnoCallManager-->
+        <g id="elem_UnoCallManager">
+            <rect codeLine="190" fill="#F1F1F1" height="219.7031" id="UnoCallManager" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="293" x="4195" y="1974"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="105" x="4289" y="1993.5332">UnoCallManager</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="4196" x2="4487" y1="2001.6094" y2="2001.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="173" x="4201" y="2020.1426">+PENALTY_CARDS: int = 2</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="4201" y="2037.752">-declared: Set&lt;Player&gt; = new HashSet&lt;&gt;()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="274" x="4201" y="2055.3613">-penalized: Set&lt;Player&gt; = new HashSet&lt;&gt;()</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="4196" x2="4487" y1="2062.4375" y2="2062.4375"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="211" x="4201" y="2080.9707">+declareUno(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="281" x="4201" y="2098.5801">+hasBeenPenalized(player: Player): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="231" x="4201" y="2116.1895">+markPenalized(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="244" x="4201" y="2133.7988">+hasDeclared(player: Player): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227" x="4201" y="2151.4082">+clearDeclared(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84" x="4201" y="2169.0176">+reset(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="134" x="4201" y="2186.627">+declaredCount(): int</text>
+        </g>
+        <!--class EmptyDeckException-->
+        <g id="elem_EmptyDeckException">
+            <rect codeLine="204" fill="#F1F1F1" height="78.8281" id="EmptyDeckException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="264" x="8158.5" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="132" x="8224.5" y="211.5332">EmptyDeckException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8159.5" x2="8421.5" y1="219.6094" y2="219.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="8164.5" y="238.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8159.5" x2="8421.5" y1="245.2188" y2="245.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="252" x="8164.5" y="263.752">+EmptyDeckException(message: String)</text>
+        </g>
+        <!--class GameStalledException-->
+        <g id="elem_GameStalledException">
+            <rect codeLine="210" fill="#F1F1F1" height="78.8281" id="GameStalledException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="274" x="8457.5" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="142" x="8523.5" y="211.5332">GameStalledException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8458.5" x2="8730.5" y1="219.6094" y2="219.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="8463.5" y="238.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8458.5" x2="8730.5" y1="245.2188" y2="245.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="262" x="8463.5" y="263.752">+GameStalledException(message: String)</text>
+        </g>
+        <!--class InvalidCardException-->
+        <g id="elem_InvalidCardException">
+            <rect codeLine="216" fill="#F1F1F1" height="78.8281" id="InvalidCardException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="264" x="8766.5" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="132" x="8832.5" y="211.5332">InvalidCardException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8767.5" x2="9029.5" y1="219.6094" y2="219.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="8772.5" y="238.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8767.5" x2="9029.5" y1="245.2188" y2="245.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="252" x="8772.5" y="263.752">+InvalidCardException(message: String)</text>
+        </g>
+        <!--class InvalidConfigurationException-->
+        <g id="elem_InvalidConfigurationException">
+            <rect codeLine="222" fill="#F1F1F1" height="78.8281" id="InvalidConfigurationException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="318" x="9065.5" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="186" x="9131.5" y="211.5332">InvalidConfigurationException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="9066.5" x2="9382.5" y1="219.6094" y2="219.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="9071.5" y="238.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="9066.5" x2="9382.5" y1="245.2188" y2="245.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="306" x="9071.5" y="263.752">+InvalidConfigurationException(message: String)</text>
+        </g>
+        <!--class InvalidMoveException-->
+        <g id="elem_InvalidMoveException">
+            <rect codeLine="228" fill="#F1F1F1" height="78.8281" id="InvalidMoveException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="267" x="9419" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="135" x="9485" y="211.5332">InvalidMoveException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="9420" x2="9685" y1="219.6094" y2="219.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="9425" y="238.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="9420" x2="9685" y1="245.2188" y2="245.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="255" x="9425" y="263.752">+InvalidMoveException(message: String)</text>
+        </g>
+        <!--class UnoException-->
+        <g id="elem_UnoException">
+            <rect codeLine="234" fill="#F1F1F1" height="96.4375" id="UnoException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="338" x="8729.5" y="939"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="86" x="8855.5" y="958.5332">UnoException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8730.5" x2="9066.5" y1="966.6094" y2="966.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="8735.5" y="985.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8730.5" x2="9066.5" y1="992.2188" y2="992.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="206" x="8735.5" y="1010.752">+UnoException(message: String)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="326" x="8735.5" y="1028.3613">+UnoException(message: String, cause: Throwable)</text>
+        </g>
+        <!--class ActionCard-->
+        <g id="elem_ActionCard">
+            <rect codeLine="241" fill="#F1F1F1" height="114.0469" id="ActionCard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="278" x="6606.5" y="2650"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="70" x="6710.5" y="2669.5332">ActionCard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="6607.5" x2="6883.5" y1="2677.6094" y2="2677.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="215" x="6612.5" y="2696.1426">+ACTION_POINT_VALUE: int = 20</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="6607.5" x2="6883.5" y1="2703.2188" y2="2703.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="161" x="6612.5" y="2721.752">#ActionCard(color: Color)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="6612.5" y="2739.3613">+getPointValue(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="266" x="6612.5" y="2756.9707">#sameTypeAs(topDiscard: Card): boolean</text>
+        </g>
+        <!--class Card-->
+        <g id="elem_Card">
+            <rect codeLine="249" fill="#F1F1F1" height="237.3125" id="Card" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="408" x="5478.5" y="3588"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="31" x="5667" y="3607.5332">Card</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="5479.5" x2="5885.5" y1="3615.6094" y2="3615.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="78" x="5484.5" y="3634.1426">-color: Color</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="5479.5" x2="5885.5" y1="3641.2188" y2="3641.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="122" x="5484.5" y="3659.752">#Card(color: Color)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="5484.5" y="3677.3613">+getColor(): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="5484.5" y="3694.9707">+isWild(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="5484.5" y="3712.5801">+getSymbol(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="119" x="5484.5" y="3730.1895">+getName(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="5484.5" y="3747.7988">+getPointValue(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="5484.5" y="3765.4082">+isPlayableOn(topDiscard: Card, currentColor: Color): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="5484.5" y="3783.0176">+toString(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="201" x="5484.5" y="3800.627">+equals(other: Object): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="5484.5" y="3818.2363">+hashCode(): int</text>
+        </g>
+        <!--class CardFactory-->
+        <g id="elem_CardFactory">
+            <rect codeLine="264" fill="#F1F1F1" height="272.5313" id="CardFactory" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="390" x="7229.5" y="1518"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="79" x="7385" y="1537.5332">CardFactory</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="7230.5" x2="7618.5" y1="1545.6094" y2="1545.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="193" x="7235.5" y="1564.1426">-ZEROS_PER_COLOR: int = 1</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="204" x="7235.5" y="1581.752">-COPIES_PER_NUMBER: int = 2</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="198" x="7235.5" y="1599.3613">-COPIES_PER_ACTION: int = 2</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="145" x="7235.5" y="1616.9707">-WILD_COPIES: int = 4</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="229" x="7235.5" y="1634.5801">+STANDARD_DECK_SIZE: int = 108</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="7230.5" x2="7618.5" y1="1641.6563" y2="1641.6563"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="94" x="7235.5" y="1660.1895">-CardFactory()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="378" x="7235.5" y="1677.7988">+createNumberCard(color: Color, number: int): NumberCard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="255" x="7235.5" y="1695.4082">+createSkipCard(color: Color): SkipCard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="307" x="7235.5" y="1713.0176">+createReverseCard(color: Color): ReverseCard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="317" x="7235.5" y="1730.627">+createDrawTwoCard(color: Color): DrawTwoCard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="182" x="7235.5" y="1748.2363">+createWildCard(): WildCard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="306" x="7235.5" y="1765.8457">+createWildDrawFourCard(): WildDrawFourCard</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="235" x="7235.5" y="1783.4551">+createStandardDeck(): Deck&lt;Card&gt;</text>
+        </g>
+        <!--class ColorCard-->
+        <g id="elem_ColorCard">
+            <rect codeLine="281" fill="#F1F1F1" height="96.4375" id="ColorCard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="408" x="6541.5" y="3264.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="65" x="6713" y="3284.0332">ColorCard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="6542.5" x2="6948.5" y1="3292.1094" y2="3292.1094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="6542.5" x2="6948.5" y1="3300.1094" y2="3300.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="156" x="6547.5" y="3318.6426">#ColorCard(color: Color)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="6547.5" y="3336.252">+isPlayableOn(topDiscard: Card, currentColor: Color): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="119" x="6547.5" y="3353.8613">+getName(): String</text>
+        </g>
+        <!--class Deck-->
+        <g id="elem_Deck">
+            <rect codeLine="287" fill="#F1F1F1" height="184.4844" id="Deck" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="279" x="6020" y="1992"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="32" x="6143.5" y="2011.5332">Deck</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="6021" x2="6298" y1="2019.6094" y2="2019.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="125" x="6026" y="2038.1426">-KEEP_TOP: int = 1</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="6026" y="2055.752">-random: Random</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="6021" x2="6298" y1="2062.8281" y2="2062.8281"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="50" x="6026" y="2081.3613">+Deck()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="159" x="6026" y="2098.9707">+Deck(random: Random)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="65" x="6026" y="2116.5801">+draw(): T</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="267" x="6026" y="2134.1895">+recycleFrom(discardPile: DiscardPile): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="103" x="6026" y="2151.7988">+remaining(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="131" x="6026" y="2169.4082">+snapshot(): List&lt;T&gt;</text>
+        </g>
+        <!--class DiscardPile-->
+        <g id="elem_DiscardPile">
+            <rect codeLine="299" fill="#F1F1F1" height="114.0469" id="DiscardPile" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="274" x="5948.5" y="2650"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="71" x="6050" y="2669.5332">DiscardPile</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="5949.5" x2="6221.5" y1="2677.6094" y2="2677.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="5949.5" x2="6221.5" y1="2685.6094" y2="2685.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="145" x="5954.5" y="2704.1426">+play(card: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="77" x="5954.5" y="2721.752">+top(): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="262" x="5954.5" y="2739.3613">+takeAllButTop(keepTop: int): List&lt;Card&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84" x="5954.5" y="2756.9707">+reset(): void</text>
+        </g>
+        <!--class DrawTwoCard-->
+        <g id="elem_DrawTwoCard">
+            <rect codeLine="306" fill="#F1F1F1" height="114.0469" id="DrawTwoCard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="408" x="7220.5" y="2027"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="89" x="7380" y="2046.5332">DrawTwoCard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="7221.5" x2="7627.5" y1="2054.6094" y2="2054.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="163" x="7226.5" y="2073.1426">+DRAW_AMOUNT: int = 2</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="7221.5" x2="7627.5" y1="2080.2188" y2="2080.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="180" x="7226.5" y="2098.752">+DrawTwoCard(color: Color)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="7226.5" y="2116.3613">+getSymbol(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="7226.5" y="2133.9707">+isPlayableOn(topDiscard: Card, currentColor: Color): boolean</text>
+        </g>
+        <!--class NumberCard-->
+        <g id="elem_NumberCard">
+            <rect codeLine="314" fill="#F1F1F1" height="219.7031" id="NumberCard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="408" x="7055.5" y="2597"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="80" x="7219.5" y="2616.5332">NumberCard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="7056.5" x2="7462.5" y1="2624.6094" y2="2624.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="143" x="7061.5" y="2643.1426">+MIN_NUMBER: int = 0</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="148" x="7061.5" y="2660.752">+MAX_NUMBER: int = 9</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="76" x="7061.5" y="2678.3613">-number: int</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="7056.5" x2="7462.5" y1="2685.4375" y2="2685.4375"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="250" x="7061.5" y="2703.9707">+NumberCard(color: Color, number: int)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="110" x="7061.5" y="2721.5801">+getNumber(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="7061.5" y="2739.1895">+getSymbol(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="7061.5" y="2756.7988">+getPointValue(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="7061.5" y="2774.4082">+isPlayableOn(topDiscard: Card, currentColor: Color): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="201" x="7061.5" y="2792.0176">+equals(other: Object): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="7061.5" y="2809.627">+hashCode(): int</text>
+        </g>
+        <!--class Pile-->
+        <g id="elem_Pile">
+            <rect codeLine="328" fill="#F1F1F1" height="219.7031" id="Pile" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="347" x="5929" y="3202.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="23" x="6091" y="3222.0332">Pile</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="5930" x2="6275" y1="3230.1094" y2="3230.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="329" x="5935" y="3248.6426">#cards: java.util.List&lt;T&gt; = new java.util.ArrayList&lt;&gt;()</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="5930" x2="6275" y1="3255.7188" y2="3255.7188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="65" x="5935" y="3274.252">+size(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="5935" y="3291.8613">+isEmpty(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="128" x="5935" y="3309.4707">+push(card: T): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="335" x="5935" y="3327.0801">+addAll(more: java.util.Collection&lt;? extends T&gt;): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="66" x="5935" y="3344.6895">+peek(): T</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="59" x="5935" y="3362.2988">+pop(): T</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="183" x="5935" y="3379.9082">+getCards(): java.util.List&lt;T&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="255" x="5935" y="3397.5176">+shuffle(random: java.util.Random): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="5935" y="3415.127">+clear(): void</text>
+        </g>
+        <!--class ReverseCard-->
+        <g id="elem_ReverseCard">
+            <rect codeLine="342" fill="#F1F1F1" height="96.4375" id="ReverseCard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="408" x="6334.5" y="2036"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84" x="6496.5" y="2055.5332">ReverseCard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="6335.5" x2="6741.5" y1="2063.6094" y2="2063.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="6335.5" x2="6741.5" y1="2071.6094" y2="2071.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="175" x="6340.5" y="2090.1426">+ReverseCard(color: Color)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="6340.5" y="2107.752">+getSymbol(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="6340.5" y="2125.3613">+isPlayableOn(topDiscard: Card, currentColor: Color): boolean</text>
+        </g>
+        <!--class SkipCard-->
+        <g id="elem_SkipCard">
+            <rect codeLine="348" fill="#F1F1F1" height="96.4375" id="SkipCard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="408" x="6777.5" y="2036"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="58" x="6952.5" y="2055.5332">SkipCard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="6778.5" x2="7184.5" y1="2063.6094" y2="2063.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="6778.5" x2="7184.5" y1="2071.6094" y2="2071.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="149" x="6783.5" y="2090.1426">+SkipCard(color: Color)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="6783.5" y="2107.752">+getSymbol(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="6783.5" y="2125.3613">+isPlayableOn(topDiscard: Card, currentColor: Color): boolean</text>
+        </g>
+        <!--class WildCard-->
+        <g id="elem_WildCard">
+            <rect codeLine="354" fill="#F1F1F1" height="149.2656" id="WildCard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="408" x="7611.5" y="2632.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="58" x="7786.5" y="2652.0332">WildCard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="7612.5" x2="8018.5" y1="2660.1094" y2="2660.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="198" x="7617.5" y="2678.6426">+WILD_POINT_VALUE: int = 50</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="7612.5" x2="8018.5" y1="2685.7188" y2="2685.7188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="76" x="7617.5" y="2704.252">+WildCard()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="7617.5" y="2721.8613">+getSymbol(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="119" x="7617.5" y="2739.4707">+getName(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="7617.5" y="2757.0801">+getPointValue(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="396" x="7617.5" y="2774.6895">+isPlayableOn(topDiscard: Card, currentColor: Color): boolean</text>
+        </g>
+        <!--class WildDrawFourCard-->
+        <g id="elem_WildDrawFourCard">
+            <rect codeLine="364" fill="#F1F1F1" height="131.6563" id="WildDrawFourCard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="213" x="7735" y="2018"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="120" x="7781.5" y="2037.5332">WildDrawFourCard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="7736" x2="7947" y1="2045.6094" y2="2045.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="163" x="7741" y="2064.1426">+DRAW_AMOUNT: int = 4</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="7736" x2="7947" y1="2071.2188" y2="2071.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="7741" y="2089.752">+getSymbol(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="119" x="7741" y="2107.3613">+getName(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="201" x="7741" y="2124.9707">+equals(other: Object): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="7741" y="2142.5801">+hashCode(): int</text>
+        </g>
+        <!--class GameState-->
+        <g id="elem_GameState">
+            <rect codeLine="373" fill="#F1F1F1" height="466.2344" id="GameState" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="1027" x="2012" y="1851"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="71" x="2490" y="1870.5332">GameState</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2013" x2="3038" y1="1878.6094" y2="1878.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="138" x="2018" y="1897.1426">-currentPlayer: Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123" x="2018" y="1914.752">-direction: Direction</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="2018" y="1932.3613">-topDiscard: Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="2018" y="1949.9707">-currentColor: Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="149" x="2018" y="1967.5801">-pendingDrawCount: int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="128" x="2018" y="1985.1895">-unoCalled: boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="137" x="2018" y="2002.7988">-players: List&lt;Player&gt;</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="2013" x2="3038" y1="2009.875" y2="2009.875"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="1015" x="2018" y="2028.4082">+GameState(currentPlayer: Player, direction: Direction, topDiscard: Card, currentColor: Color, pendingDrawCount: int, unoCalled: boolean, players: List&lt;Player&gt;)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="174" x="2018" y="2046.0176">+getCurrentPlayer(): Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="158" x="2018" y="2063.627">+getDirection(): Direction</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="150" x="2018" y="2081.2363">+getTopDiscard(): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="162" x="2018" y="2098.8457">+getCurrentColor(): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="183" x="2018" y="2116.4551">+getPendingDrawCount(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="2018" y="2134.0645">+isUnoCalled(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171" x="2018" y="2151.6738">+getPlayers(): List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="182" x="2018" y="2169.2832">+getCurrentPlayerIndex(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="209" x="2018" y="2186.8926">+findPlayer(name: String): Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="292" x="2018" y="2204.502">+setCurrentPlayer(currentPlayer: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="245" x="2018" y="2222.1113">+setDirection(direction: Direction): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="251" x="2018" y="2239.7207">+setTopDiscard(topDiscard: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="274" x="2018" y="2257.3301">+setCurrentColor(currentColor: Color): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="337" x="2018" y="2274.9395">+setPendingDrawCount(pendingDrawCount: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="259" x="2018" y="2292.5488">+setUnoCalled(unoCalled: boolean): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="2018" y="2310.1582">+toString(): String</text>
+        </g>
+        <!--class Move-->
+        <g id="elem_Move">
+            <rect codeLine="401" fill="#F1F1F1" height="325.3594" id="Move" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="480" x="5131.5" y="3150"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="34" x="5354.5" y="3169.5332">Move</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="5132.5" x2="5610.5" y1="3177.6094" y2="3177.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="106" x="5137.5" y="3196.1426">-type: MoveType</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="72" x="5137.5" y="3213.752">-card: Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="127" x="5137.5" y="3231.3613">-chosenColor: Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="110" x="5137.5" y="3248.9707">-callUno: boolean</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="5132.5" x2="5610.5" y1="3256.0469" y2="3256.0469"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="468" x="5137.5" y="3274.5801">-Move(type: MoveType, card: Card, chosenColor: Color, callUno: boolean)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="184" x="5137.5" y="3292.1895">+playCard(card: Card): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="297" x="5137.5" y="3309.7988">+playCard(card: Card, callUno: boolean): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="427" x="5137.5" y="3327.4082">+playCard(card: Card, chosenColor: Color, callUno: boolean): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="121" x="5137.5" y="3345.0176">+drawCard(): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="106" x="5137.5" y="3362.627">+callUno(): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="213" x="5137.5" y="3380.2363">+chooseColor(color: Color): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="144" x="5137.5" y="3397.8457">+getType(): MoveType</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="5137.5" y="3415.4551">+getCard(): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="163" x="5137.5" y="3433.0645">+getChosenColor(): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="136" x="5137.5" y="3450.6738">+isCallUno(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="5137.5" y="3468.2832">+toString(): String</text>
+        </g>
+        <!--class ScoreBoard-->
+        <g id="elem_ScoreBoard">
+            <rect codeLine="421" fill="#F1F1F1" height="237.3125" id="ScoreBoard" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="374" x="3538.5" y="1965.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="75" x="3688" y="1985.0332">ScoreBoard</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="3539.5" x2="3911.5" y1="1993.1094" y2="1993.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="362" x="3544.5" y="2011.6426">-scores: Map&lt;Player, Integer&gt; = new LinkedHashMap&lt;&gt;()</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="3539.5" x2="3911.5" y1="2018.7188" y2="2018.7188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="187" x="3544.5" y="2037.252">+register(player: Player): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="3544.5" y="2054.8613">+addScore(player: Player, points: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="185" x="3544.5" y="2072.4707">+getScore(player: Player): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="176" x="3544.5" y="2090.0801">+getRanking(): List&lt;Player&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="220" x="3544.5" y="2107.6895">+getRankings(): List&lt;PlayerScore&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="131" x="3544.5" y="2125.2988">+getLeader(): Player</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="3544.5" y="2142.9082">+isEmpty(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="215" x="3544.5" y="2160.5176">+snapshot(): Map&lt;Player,Integer&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84" x="3544.5" y="2178.127">+reset(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="3544.5" y="2195.7363">+toString(): String</text>
+        </g>
+        <!--class AIPlayer-->
+        <g id="elem_AIPlayer">
+            <rect codeLine="436" fill="#F1F1F1" height="149.2656" id="AIPlayer" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="373" x="2747" y="912.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="52" x="2907.5" y="932.0332">AIPlayer</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="2748" x2="3119" y1="940.1094" y2="940.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="2753" y="958.6426">-strategy: AIStrategy</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="2748" x2="3119" y1="965.7188" y2="965.7188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="282" x="2753" y="984.252">+AIPlayer(name: String, strategy: AIStrategy)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="248" x="2753" y="1001.8613">+setStrategy(strategy: AIStrategy): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="164" x="2753" y="1019.4707">+getStrategy(): AIStrategy</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="131" x="2753" y="1037.0801">+isHuman(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="361" x="2753" y="1054.6895">+chooseMove(state: GameState, ruleSet: RuleSet): Move</text>
+        </g>
+        <!--class Hand-->
+        <g id="elem_Hand">
+            <rect codeLine="446" fill="#F1F1F1" height="219.7031" id="Hand" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="256" x="813.5" y="3202.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="33" x="925" y="3222.0332">Hand</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="814.5" x2="1068.5" y1="3230.1094" y2="3230.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="244" x="819.5" y="3248.6426">-cards: List&lt;Card&gt; = new ArrayList&lt;&gt;()</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="814.5" x2="1068.5" y1="3255.7188" y2="3255.7188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="143" x="819.5" y="3274.252">+add(card: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171" x="819.5" y="3291.8613">+remove(card: Card): Card</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="197" x="819.5" y="3309.4707">+contains(card: Card): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="65" x="819.5" y="3327.0801">+size(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="819.5" y="3344.6895">+isEmpty(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="153" x="819.5" y="3362.2988">+getCards(): List&lt;Card&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="819.5" y="3379.9082">+clear(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="107" x="819.5" y="3397.5176">+totalPoints(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="819.5" y="3415.127">+toString(): String</text>
+        </g>
+        <!--class HumanPlayer-->
+        <g id="elem_HumanPlayer">
+            <rect codeLine="460" fill="#F1F1F1" height="166.875" id="HumanPlayer" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="384" x="4907.5" y="903.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84" x="5057.5" y="923.0332">HumanPlayer</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="4908.5" x2="5290.5" y1="931.1094" y2="931.1094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="187" x="4913.5" y="949.6426">-moveProvider: MoveProvider</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="4908.5" x2="5290.5" y1="956.7188" y2="956.7188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="182" x="4913.5" y="975.252">+HumanPlayer(name: String)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="372" x="4913.5" y="992.8613">+HumanPlayer(name: String, moveProvider: MoveProvider)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="340" x="4913.5" y="1010.4707">+setMoveProvider(moveProvider: MoveProvider): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="220" x="4913.5" y="1028.0801">+getMoveProvider(): MoveProvider</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="131" x="4913.5" y="1045.6895">+isHuman(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="361" x="4913.5" y="1063.2988">+chooseMove(state: GameState, ruleSet: RuleSet): Move</text>
+        </g>
+        <!--class Player-->
+        <g id="elem_Player">
+            <rect codeLine="471" fill="#F1F1F1" height="202.0938" id="Player" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="373" x="3659" y="2606"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="40" x="3825.5" y="2625.5332">Player</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="3660" x2="4031" y1="2633.6094" y2="2633.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="85" x="3665" y="2652.1426">-name: String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="166" x="3665" y="2669.752">-hand: Hand = new Hand()</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="3660" x2="4031" y1="2676.8281" y2="2676.8281"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="138" x="3665" y="2695.3613">#Player(name: String)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="119" x="3665" y="2712.9707">+getName(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="3665" y="2730.5801">+getHand(): Hand</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="99" x="3665" y="2748.1895">+handSize(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="131" x="3665" y="2765.7988">+isHuman(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="361" x="3665" y="2783.4082">+chooseMove(state: GameState, ruleSet: RuleSet): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="3665" y="2801.0176">+toString(): String</text>
+        </g>
+        <!--class GameLauncher-->
+        <g id="elem_GameLauncher">
+            <rect codeLine="484" fill="#F1F1F1" height="78.8281" id="GameLauncher" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="175" x="9721" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98" x="9759.5" y="211.5332">GameLauncher</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="9722" x2="9895" y1="219.6094" y2="219.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="9722" x2="9895" y1="227.6094" y2="227.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="113" x="9727" y="246.1426">-GameLauncher()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="163" x="9727" y="263.752">+main(args: String[]): void</text>
+        </g>
+        <!--class GamePanel-->
+        <g id="elem_GamePanel">
+            <rect codeLine="489" fill="#F1F1F1" height="659.9375" id="GamePanel" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="486" x="8159.5" y="2377"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="74" x="8365.5" y="2396.5332">GamePanel</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8160.5" x2="8644.5" y1="2404.6094" y2="2404.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="151" x="8165.5" y="2423.1426">-CARD_WIDTH: int = 84</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="165" x="8165.5" y="2440.752">-CARD_HEIGHT: int = 100</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="385" x="8165.5" y="2458.3613">-topCard: JLabel = new JLabel("-", SwingConstants.CENTER)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="289" x="8165.5" y="2475.9707">-colourLabel: JLabel = new JLabel("Colour: -")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="318" x="8165.5" y="2493.5801">-directionLabel: JLabel = new JLabel("Direction: -")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="348" x="8165.5" y="2511.1895">-pendingLabel: JLabel = new JLabel("Pending draw: 0")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="263" x="8165.5" y="2528.7988">-turnLabel: JLabel = new JLabel("Turn: -")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="285" x="8165.5" y="2546.4082">-handTitle: JLabel = new JLabel("Your hand")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="230" x="8165.5" y="2564.0176">-rulesLabel: JLabel = new JLabel(" ")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="219" x="8165.5" y="2581.627">-opponents: JPanel = new JPanel()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="213" x="8165.5" y="2599.2363">-log: JTextArea = new JTextArea()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="474" x="8165.5" y="2616.8457">-handPanel: JPanel = new JPanel(new FlowLayout(FlowLayout.LEFT, 8, 8))</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="275" x="8165.5" y="2634.4551">-drawButton: JButton = new JButton("Draw")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="294" x="8165.5" y="2652.0645">-unoButton: JButton = new JButton("Call UNO")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="304" x="8165.5" y="2669.6738">-quitButton: JButton = new JButton("Quit Match")</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="270" x="8165.5" y="2687.2832">-moveSink: Consumer&lt;Move&gt; = move -&gt; {}</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="167" x="8165.5" y="2704.8926">-snapshot: TableSnapshot</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="8165.5" y="2722.502">-interactive: boolean</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8160.5" x2="8644.5" y1="2729.5781" y2="2729.5781"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="203" x="8165.5" y="2748.1113">+GamePanel(onQuit: Runnable)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="409" x="8165.5" y="2765.7207">-bindKey(key: String, actionName: String, action: Runnable): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="249" x="8165.5" y="2783.3301">-field(title: String, value: JLabel): JPanel</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="280" x="8165.5" y="2800.9395">+setMoveSink(sink: Consumer&lt;Move&gt;): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="256" x="8165.5" y="2818.5488">+render(snapshot: TableSnapshot): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="226" x="8165.5" y="2836.1582">+appendLog(message: String): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="107" x="8165.5" y="2853.7676">+clearLog(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="324" x="8165.5" y="2871.377">-rebuildOpponents(snapshot: TableSnapshot): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="287" x="8165.5" y="2888.9863">-rebuildHand(snapshot: TableSnapshot): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="326" x="8165.5" y="2906.5957">-cardButton(card: Card, playable: boolean): JButton</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="193" x="8165.5" y="2924.2051">-chooseCard(card: Card): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="175" x="8165.5" y="2941.8145">-playCardAt(index: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="121" x="8165.5" y="2959.4238">-askColour(): Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="166" x="8165.5" y="2977.0332">-submit(move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="141" x="8165.5" y="2994.6426">-updateButtons(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="231" x="8165.5" y="3012.252">-colorOf(color: Color): java.awt.Color</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="178" x="8165.5" y="3029.8613">-labelOf(color: Color): String</text>
+        </g>
+        <!--class MenuPanel-->
+        <g id="elem_MenuPanel">
+            <rect codeLine="528" fill="#F1F1F1" height="114.0469" id="MenuPanel" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="464" x="8230.5" y="930"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="71" x="8427" y="949.5332">MenuPanel</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8231.5" x2="8693.5" y1="957.6094" y2="957.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="8236.5" y="976.1426">-BUTTON_WIDTH: int = 240</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="174" x="8236.5" y="993.752">-BUTTON_HEIGHT: int = 38</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8231.5" x2="8693.5" y1="1000.8281" y2="1000.8281"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="452" x="8236.5" y="1019.3613">+MenuPanel(onStart: Runnable, onRules: Runnable, onQuit: Runnable)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="292" x="8236.5" y="1036.9707">-button(text: String, action: Runnable): JButton</text>
+        </g>
+        <!--class RulesPanel-->
+        <g id="elem_RulesPanel">
+            <rect codeLine="536" fill="#F1F1F1" height="184.4844" id="RulesPanel" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="329" x="5562" y="895"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="72" x="5690.5" y="914.5332">RulesPanel</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="5563" x2="5890" y1="922.6094" y2="922.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="5568" y="941.1426">-ruleSet: RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="126" x="5568" y="958.752">-handSize: JSpinner</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="142" x="5568" y="976.3613">-targetScore: JSpinner</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="134" x="5568" y="993.9707">-stacking: JCheckBox</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="5568" y="1011.5801">-fourOnTwo: JCheckBox</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="141" x="5568" y="1029.1895">-forcePlay: JCheckBox</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="5563" x2="5890" y1="1036.2656" y2="1036.2656"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="317" x="5568" y="1054.7988">+RulesPanel(ruleSet: RuleSet, onBack: Runnable)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="5568" y="1072.4082">-apply(): void</text>
+        </g>
+        <!--class SwingUI-->
+        <g id="elem_SwingUI">
+            <rect codeLine="548" fill="#F1F1F1" height="448.625" id="SwingUI" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="512" x="4843.5" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49" x="5075" y="26.5332">SwingUI</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="4844.5" x2="5354.5" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="255" x="4849.5" y="53.1426">-QUIT_MARKER: Move = Move.callUno()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="254" x="4849.5" y="70.752">-layout: CardLayout = new CardLayout()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="215" x="4849.5" y="88.3613">-root: JPanel = new JPanel(layout)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="155" x="4849.5" y="105.9707">-menuPanel: MenuPanel</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="4849.5" y="123.5801">-rulesPanel: RulesPanel</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="158" x="4849.5" y="141.1895">-gamePanel: GamePanel</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="460" x="4849.5" y="158.7988">-pendingMoves: BlockingQueue&lt;Move&gt; = new LinkedBlockingQueue&lt;&gt;()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="292" x="4849.5" y="176.4082">-validator: RuleValidator = new RuleValidator()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="213" x="4849.5" y="194.0176">-ruleSet: RuleSet = new RuleSet()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="138" x="4849.5" y="211.627">-engine: GameEngine</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="140" x="4849.5" y="229.2363">-human: HumanPlayer</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="155" x="4849.5" y="246.8457">-matchRunning: boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="159" x="4849.5" y="264.4551">-awaitingHuman: boolean</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="4844.5" x2="5354.5" y1="271.5313" y2="271.5313"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="67" x="4849.5" y="290.0645">+SwingUI()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="4849.5" y="307.6738">-startMatch(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="4849.5" y="325.2832">-runMatch(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="143" x="4849.5" y="342.8926">-abandonMatch(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="200" x="4849.5" y="360.502">-submitMove(move: Move): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="416" x="4849.5" y="378.1113">+getMove(state: GameState, hand: Hand, ruleSet: RuleSet): Move</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="4849.5" y="395.7207">+onGameUpdated(state: GameState): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="500" x="4849.5" y="413.3301">-snapshot(state: GameState, hand: Hand, interactive: boolean): TableSnapshot</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="227" x="4849.5" y="430.9395">+onMessage(message: String): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="390" x="4849.5" y="448.5488">+onGameOver(winner: Player, scoreBoard: ScoreBoard): void</text>
+        </g>
+        <!--class QuitSignal-->
+        <g id="elem_QuitSignal">
+            <rect codeLine="575" fill="#F1F1F1" height="78.8281" id="QuitSignal" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="188" x="9931.5" y="192"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="65" x="9993" y="211.5332">QuitSignal</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="9932.5" x2="10118.5" y1="219.6094" y2="219.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="9937.5" y="238.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="9932.5" x2="10118.5" y1="245.2188" y2="245.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="9937.5" y="263.752">~QuitSignal()</text>
+        </g>
+        <!--class ScoreFormatter-->
+        <g id="elem_ScoreFormatter">
+            <rect codeLine="581" fill="#F1F1F1" height="78.8281" id="ScoreFormatter" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="242" x="3467.5" y="1615"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="99" x="3539" y="1634.5332">ScoreFormatter</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="3468.5" x2="3708.5" y1="1642.6094" y2="1642.6094"/>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="3468.5" x2="3708.5" y1="1650.6094" y2="1650.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="3473.5" y="1669.1426">-ScoreFormatter()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="230" x="3473.5" y="1686.752">+ranking(board: ScoreBoard): String</text>
+        </g>
+        <!--link AbstractAIStrategy to AIStrategy-->
+        <g id="link_AbstractAIStrategy_AIStrategy">
+            <path codeLine="586" d="M1151.81,1070.61 C1231.23,1215.42 1383.9849,1493.9275 1441.7149,1599.1975 " fill="none" id="AbstractAIStrategy-to-AIStrategy" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="none" points="1450.37,1614.98,1446.9757,1596.3124,1436.454,1602.0825,1450.37,1614.98" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link AbstractAIStrategy to RuleValidator-->
+        <g id="link_AbstractAIStrategy_RuleValidator">
+            <path codeLine="587" d="M1143.2101,1081.6084 C1189.1501,1188.7184 1279.63,1362.11 1422.5,1458 C1532.15,1531.59 1588.02,1476.84 1713.5,1518 C1750.99,1530.3 1790.03,1546 1826.97,1562.33 " fill="none" id="AbstractAIStrategy-backto-RuleValidator" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="1138.48,1070.58,1137.1689,1077.6709,1143.2101,1081.6084,1144.5212,1074.5175,1138.48,1070.58" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AbstractAIStrategy to GameState-->
+        <g id="link_AbstractAIStrategy_GameState">
+            <path codeLine="588" d="M1135.51,1070.73 C1178.94,1180.71 1272.2,1371.25 1422.5,1458 C1592.26,1555.98 2149.5,1395.48 2302.5,1518 C2401.29,1597.11 2337.67,1673.03 2383.5,1791 C2391.1,1810.57 2397.0826,1825.1386 2405.8826,1845.1286 " fill="none" id="AbstractAIStrategy-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2408.3,1850.62,2408.3348,1840.7712,2406.2855,1846.0438,2401.0129,1843.9945,2408.3,1850.62" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AbstractAIStrategy to Hand-->
+        <g id="link_AbstractAIStrategy_Hand">
+            <path codeLine="589" d="M1077.34,1070.8 C1042.23,1174.1 984.27,1356.8 954.5,1518 C831.75,2182.67 806.75,2365.12 880.5,3037 C886.55,3092.08 897.792,3146.4524 910.032,3196.4024 " fill="none" id="AbstractAIStrategy-to-Hand" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="911.46,3202.23,913.203,3192.5366,910.27,3197.3737,905.4329,3194.4406,911.46,3202.23" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AbstractAIStrategy to RuleSet-->
+        <g id="link_AbstractAIStrategy_RuleSet">
+            <path codeLine="590" d="M1089.89,1070.63 C1069.93,1174.52 1037.61,1358.59 1025.5,1518 C1016.31,1638.98 1015.38,1670.09 1025.5,1791 C1037.21,1930.91 1140.48,2933.65 1235.5,3037 C1326.11,3135.56 1630.0885,3207.1834 1893.3585,3252.9034 " fill="none" id="AbstractAIStrategy-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="1899.27,3253.93,1891.0871,3248.4491,1894.3437,3253.0745,1889.7183,3256.3311,1899.27,3253.93" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AbstractAIStrategy to Move-->
+        <g id="link_AbstractAIStrategy_Move">
+            <path codeLine="591" d="M1102.32,1070.67 C1098.14,1222.33 1105.52,1551.39 1228.5,1791 C1381.34,2088.79 1468.91,2165.72 1767.5,2317 C1912.59,2390.51 2011.88,2263.63 2128.5,2377 C2342.81,2585.33 2035.35,2837.05 2257.5,3037 C2284.25,3061.08 4400.0094,3233.3383 5125.4594,3291.7683 " fill="none" id="AbstractAIStrategy-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5131.44,3292.25,5122.7902,3287.5404,5126.4561,3291.8486,5122.1479,3295.5145,5131.44,3292.25" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AbstractAIStrategy to Card-->
+        <g id="link_AbstractAIStrategy_Card">
+            <path codeLine="592" d="M1056.67,1070.55 C850.85,1423.05 109.33,2816.46 795.5,3528 C960.4,3699 4567.32,3706.6751 5472.36,3705.9051 " fill="none" id="AbstractAIStrategy-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5478.36,3705.9,5469.36,3701.9,5473.36,3705.9,5469.36,3709.9,5478.36,3705.9" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AggressiveStrategy to AbstractAIStrategy-->
+        <g id="link_AggressiveStrategy_AbstractAIStrategy">
+            <path codeLine="593" d="M1483.75,297.72 C1408.65,434.74 1243.2623,736.4959 1160.4723,887.5259 " fill="none" id="AggressiveStrategy-to-AbstractAIStrategy" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="1151.82,903.31,1165.7337,890.41,1155.211,884.6418,1151.82,903.31" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AggressiveStrategy to GameState-->
+        <g id="link_AggressiveStrategy_GameState">
+            <path codeLine="594" d="M1808.22,276.65 C2067.95,322.92 2421.42,404.46 2506.5,516 C2661.29,718.94 2600.0736,1460.1691 2555.9636,1844.8291 " fill="none" id="AggressiveStrategy-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2555.28,1850.79,2560.2793,1842.3043,2555.8496,1845.8226,2552.3314,1841.3929,2555.28,1850.79" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AggressiveStrategy to Hand-->
+        <g id="link_AggressiveStrategy_Hand">
+            <path codeLine="595" d="M1451.38,297.58 C1393.02,349.32 1304.25,418.96 1213.5,456 C1127.64,491.05 861.18,445.87 800.5,516 C702.13,629.69 716.13,2469 831.5,3037 C842.97,3093.48 863.1097,3147.7098 884.8297,3196.9798 " fill="none" id="AggressiveStrategy-to-Hand" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="887.25,3202.47,887.2797,3192.6212,885.2331,3197.8948,879.9595,3195.8482,887.25,3202.47" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AggressiveStrategy to RuleSet-->
+        <g id="link_AggressiveStrategy_RuleSet">
+            <path codeLine="596" d="M1536.15,297.6 C1582.82,496.42 1693.97,1103.7 1412.5,1458 C1359,1525.35 1279.02,1448.39 1228.5,1518 C1201.05,1555.82 1223.04,2906.57 1330.5,3037 C1405,3127.42 1660.0679,3196.8464 1893.3979,3243.7964 " fill="none" id="AggressiveStrategy-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="1899.28,3244.98,1891.2459,3239.2832,1894.3782,3243.9937,1889.6678,3247.126,1899.28,3244.98" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AggressiveStrategy to Card-->
+        <g id="link_AggressiveStrategy_Card">
+            <path codeLine="597" d="M1452.17,297.57 C1393.95,349.67 1304.95,419.81 1213.5,456 C1112.32,496.04 804.35,438.96 727.5,516 C490.76,753.33 309.21,3299.52 554.5,3528 C737.5,3698.46 4540.37,3706.4439 5472.16,3705.8439 " fill="none" id="AggressiveStrategy-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5478.16,3705.84,5469.16,3701.84,5473.16,3705.84,5469.16,3709.84,5478.16,3705.84" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AIStrategy to GameState-->
+        <g id="link_AIStrategy_GameState">
+            <path codeLine="598" d="M1531.79,1694.16 C1579.64,1723.62 1649,1763.66 1713.5,1791 C1798.94,1827.22 1825.61,1821.2 1913.5,1851 C1945.65,1861.9 1972.979,1871.4035 2006.159,1883.2435 " fill="none" id="AIStrategy-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2011.81,1885.26,2004.6779,1878.4679,2007.1008,1883.5796,2001.9892,1886.0026,2011.81,1885.26" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AIStrategy to Hand-->
+        <g id="link_AIStrategy_Hand">
+            <path codeLine="599" d="M1403.05,1694.09 C1348.96,1728.26 1276.04,1783.19 1235.5,1851 C967.91,2298.61 939.4605,2941.11 939.4405,3196.4 " fill="none" id="AIStrategy-to-Hand" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="939.44,3202.4,943.44,3193.4,939.44,3197.4,935.44,3193.4,939.44,3202.4" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AIStrategy to RuleSet-->
+        <g id="link_AIStrategy_RuleSet">
+            <path codeLine="600" d="M1458.36,1694.26 C1401.34,1870.18 1192.17,2603.57 1510.5,3037 C1601.79,3161.3 1747.2184,3228.2784 1893.4784,3265.8184 " fill="none" id="AIStrategy-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="1899.29,3267.31,1891.567,3261.1981,1894.447,3266.067,1889.5781,3268.9469,1899.29,3267.31" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AIStrategy to Move-->
+        <g id="link_AIStrategy_Move">
+            <path codeLine="601" d="M1559.59,1694.1 C1625.97,1727.18 1714.92,1780.63 1771.5,1851 C1910.22,2023.54 1778.06,2174.5 1947.5,2317 C2056.24,2408.45 2160.17,2277.41 2261.5,2377 C2475.23,2587.06 2175.87,2837.51 2399.5,3037 C2450.46,3082.45 4427.4978,3238.7781 5125.4878,3292.6681 " fill="none" id="AIStrategy-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5131.47,3293.13,5122.8046,3288.4491,5126.4848,3292.7451,5122.1888,3296.4253,5131.47,3293.13" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DefensiveStrategy to AbstractAIStrategy-->
+        <g id="link_DefensiveStrategy_AbstractAIStrategy">
+            <path codeLine="602" d="M922.29,288.52 C957.02,420 1039.2842,731.4866 1080.0842,885.9866 " fill="none" id="DefensiveStrategy-to-AbstractAIStrategy" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="1084.68,903.39,1085.8853,884.4547,1074.283,887.5186,1084.68,903.39" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DefensiveStrategy to GameState-->
+        <g id="link_DefensiveStrategy_GameState">
+            <path codeLine="603" d="M968.36,288.65 C1026.94,339.7 1120.15,413.37 1213.5,456 C1321.77,505.44 1370.98,457.26 1474.5,516 C2011.17,820.52 2160.88,965.43 2435.5,1518 C2486.34,1620.29 2509.0814,1738.718 2519.3514,1844.728 " fill="none" id="DefensiveStrategy-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2519.93,1850.7,2523.0435,1841.3562,2519.4479,1845.7233,2515.0808,1842.1276,2519.93,1850.7" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DefensiveStrategy to Hand-->
+        <g id="link_DefensiveStrategy_Hand">
+            <path codeLine="604" d="M839.58,288.59 C782.01,340.74 703.27,424.05 667.5,516 C484.06,987.53 622.5,1147.55 622.5,1653.5 C622.5,1653.5 622.5,1653.5 622.5,2085 C622.5,2511.24 580.79,2641.01 738.5,3037 C762.24,3096.61 798.4343,3150.2189 836.6543,3197.6289 " fill="none" id="DefensiveStrategy-to-Hand" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="840.42,3202.3,837.8856,3192.7828,837.2819,3198.4074,831.6574,3197.8037,840.42,3202.3" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DefensiveStrategy to RuleSet-->
+        <g id="link_DefensiveStrategy_RuleSet">
+            <path codeLine="605" d="M879.4,288.58 C853.03,344.56 815.49,433.84 800.5,516 C699.31,1070.66 696.31,2630.01 1086.5,3037 C1197.87,3153.16 1583.443,3226.0444 1893.293,3267.4944 " fill="none" id="DefensiveStrategy-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="1899.24,3268.29,1890.8498,3263.132,1894.2841,3267.627,1889.7891,3271.0613,1899.24,3268.29" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DefensiveStrategy to Card-->
+        <g id="link_DefensiveStrategy_Card">
+            <path codeLine="606" d="M833.75,288.68 C772.43,334.83 682.42,401.27 601.5,456 C559.82,484.19 533.03,473.89 505.5,516 C225.91,943.7 338.5,1142.53 338.5,1653.5 C338.5,1653.5 338.5,1653.5 338.5,2708 C338.5,2891.74 308.57,3404.37 444.5,3528 C633.76,3700.14 4528.41,3706.8158 5472.22,3705.9058 " fill="none" id="DefensiveStrategy-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5478.22,3705.9,5469.2161,3701.9087,5473.22,3705.9048,5469.2239,3709.9087,5478.22,3705.9" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RandomStrategy to AbstractAIStrategy-->
+        <g id="link_RandomStrategy_AbstractAIStrategy">
+            <path codeLine="607" d="M374.74,306.12 C526.69,447.3 844.9031,742.9482 1004.2531,890.9982 " fill="none" id="RandomStrategy-to-AbstractAIStrategy" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="1017.44,903.25,1008.337,886.6026,1000.1692,895.3939,1017.44,903.25" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RandomStrategy to GameState-->
+        <g id="link_RandomStrategy_GameState">
+            <path codeLine="608" d="M370.73,306.26 C428.67,358.06 513.51,423.65 601.5,456 C771.11,518.36 1285.51,387.43 1412.5,516 C1559.88,665.21 1322.58,1309.32 1470.5,1458 C1611.71,1599.94 2217.28,1387.94 2369.5,1518 C2464.1,1598.83 2398.63,1671 2431.5,1791 C2436.85,1810.52 2440.9562,1824.933 2447.0062,1845.103 " fill="none" id="RandomStrategy-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2448.73,1850.85,2449.9756,1841.0802,2447.2935,1846.0608,2442.3129,1843.3787,2448.73,1850.85" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RandomStrategy to Hand-->
+        <g id="link_RandomStrategy_Hand">
+            <path codeLine="609" d="M296.38,306.25 C302.14,699.03 343.27,2545.48 610.5,3037 C656.77,3122.1 736.1586,3188.1354 808.1486,3235.8454 " fill="none" id="RandomStrategy-to-Hand" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="813.15,3239.16,807.8577,3230.8539,808.9822,3236.3979,803.4382,3237.5224,813.15,3239.16" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RandomStrategy to RuleSet-->
+        <g id="link_RandomStrategy_RuleSet">
+            <path codeLine="610" d="M309.01,306.08 C390.07,747.35 808.83,3024.36 821.5,3037 C840.87,3056.32 1460.5376,3166.1486 1893.4676,3240.9386 " fill="none" id="RandomStrategy-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="1899.38,3241.96,1891.1923,3236.4863,1894.453,3241.1088,1889.8304,3244.3695,1899.38,3241.96" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RandomStrategy to Card-->
+        <g id="link_RandomStrategy_Card">
+            <path codeLine="611" d="M293.03,306.08 C286.18,516.27 267.5,1137.49 267.5,1653.5 C267.5,1653.5 267.5,1653.5 267.5,2708 C267.5,3073.55 67.3,3275.36 331.5,3528 C426.23,3618.59 4504.5007,3687.2767 5472.3807,3702.3267 " fill="none" id="RandomStrategy-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5478.38,3702.42,5469.4433,3698.2806,5473.3806,3702.3423,5469.3189,3706.2796,5478.38,3702.42" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameConfig to RuleSet-->
+        <g id="link_GameConfig_RuleSet">
+            <path codeLine="612" d="M1893.7263,2799.9884 C1957.1663,2878.5984 2047.79,2990.9 2133.3,3096.87 " fill="none" id="GameConfig-backto-RuleSet" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="1886.19,2790.65,1886.8453,2797.8313,1893.7263,2799.9884,1893.0709,2792.8071,1886.19,2790.65" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link EffectResolver to Card-->
+        <g id="link_EffectResolver_Card">
+            <path codeLine="613" d="M4802.77,1694.21 C4845.92,1960.39 5097.64,3509.84 5113.5,3528 C5204.3,3631.94 5349.0037,3674.8783 5472.4737,3693.0083 " fill="none" id="EffectResolver-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5478.41,3693.88,5470.0866,3688.6149,5473.463,3693.1536,5468.9244,3696.53,5478.41,3693.88" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link EffectResolver to GameState-->
+        <g id="link_EffectResolver_GameState">
+            <path codeLine="614" d="M4674.78,1694.06 C4568.27,1726 4408.77,1769.51 4266.5,1791 C3734.1,1871.42 3580.67,1727.86 3056.5,1851 C3050.75,1852.35 3050.7949,1852.2811 3045.0149,1853.7511 " fill="none" id="EffectResolver-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3039.2,1855.23,3048.9082,1856.8883,3044.0457,1853.9976,3046.9364,1849.1351,3039.2,1855.23" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link EffectResolver to RuleSet-->
+        <g id="link_EffectResolver_RuleSet">
+            <path codeLine="615" d="M4798.2,1694.13 C4806.3,1897.5 4832.88,2841.97 4638.5,3037 C4505.36,3170.58 3352.0302,3254.1367 2719.7702,3290.3767 " fill="none" id="EffectResolver-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2713.78,3290.72,2722.9941,3294.1984,2718.7718,3290.4339,2722.5364,3286.2115,2713.78,3290.72" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to Player-->
+        <g id="link_GameEngine_Player">
+            <path codeLine="616" d="M3964.5225,1469.9858 C3961.0525,1490.1258 3960.04,1498.31 3957.5,1518 C3941.98,1638.34 3940.8,1670.82 3957.5,1791 C3961.31,1818.45 3970.69,1823.55 3974.5,1851 C4003,2056.14 4011.48,2113.22 3974.5,2317 C3956.02,2418.85 3912.38,2528.75 3880.59,2605.66 " fill="none" id="GameEngine-backto-Player" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="3966.56,1458.16,3961.5993,1463.3937,3964.5225,1469.9858,3969.4832,1464.752,3966.56,1458.16" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to Player-->
+        <g id="link_GameEngine_Player">
+            <path codeLine="628" d="M3999.5139,1469.9877 C3996.0639,1490.1277 3995.04,1498.31 3992.5,1518 C3976.98,1638.34 3975.8,1670.82 3992.5,1791 C3996.31,1818.45 4005.69,1823.55 4009.5,1851 C4038,2056.14 4046.48,2113.22 4009.5,2317 C3991.02,2418.85 3947.38,2528.75 3909.43,2605.66 " fill="none" id="GameEngine-backto-Player-1" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4001.54,1458.16,3996.5844,1463.3985,3999.5139,1469.9877,4004.4695,1464.7492,4001.54,1458.16" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to RuleSet-->
+        <g id="link_GameEngine_RuleSet">
+            <path codeLine="617" d="M4333.2769,1378.1173 C4404.6069,1524.4873 4469.68,1685.54 4505.5,1851 C4624.98,2402.95 4521.5,2726.94 4049.5,3037 C3835.55,3177.54 3158.1,3251.57 2713.51,3286.04 " fill="none" id="GameEngine-backto-RuleSet" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4328.02,1367.33,4327.0527,1374.4759,4333.2769,1378.1173,4334.2442,1370.9713,4328.02,1367.33" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to ScoreBoard-->
+        <g id="link_GameEngine_ScoreBoard">
+            <path codeLine="618" d="M3896.2802,1469.457 C3888.5902,1489.547 3885.48,1498.32 3878.5,1518 C3824.69,1669.68 3778.9,1849.93 3751.8,1965.35 " fill="none" id="GameEngine-backto-ScoreBoard" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="3900.57,1458.25,3894.6894,1462.4236,3896.2802,1469.457,3902.1608,1465.2835,3900.57,1458.25" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to RuleValidator-->
+        <g id="link_GameEngine_RuleValidator">
+            <path codeLine="619" d="M3888.2842,1118.7271 C3695.1542,1225.7671 3411.07,1370.33 3137.5,1458 C3117.11,1464.53 2613.39,1550.72 2285.75,1606.46 " fill="none" id="GameEngine-backto-RuleValidator" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="3898.78,1112.91,3891.5931,1112.32,3888.2842,1118.7271,3895.4712,1119.3172,3898.78,1112.91" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to EffectResolver-->
+        <g id="link_GameEngine_EffectResolver">
+            <path codeLine="620" d="M4336.7946,1205.5746 C4490.3046,1355.1546 4675.07,1535.18 4756.96,1614.98 " fill="none" id="GameEngine-backto-EffectResolver" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4328.2,1197.2,4329.7058,1204.2521,4336.7946,1205.5746,4335.2888,1198.5224,4328.2,1197.2" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to UnoCallManager-->
+        <g id="link_GameEngine_UnoCallManager">
+            <path codeLine="621" d="M4255.9052,1469.8018 C4260.6452,1489.9718 4262.38,1498.32 4266.5,1518 C4299.37,1674.89 4320.67,1859.47 4331.88,1973.87 " fill="none" id="GameEngine-backto-UnoCallManager" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4253.16,1458.12,4250.6387,1464.876,4255.9052,1469.8018,4258.4265,1463.0458,4253.16,1458.12" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to GameObserver-->
+        <g id="link_GameEngine_GameObserver">
+            <path codeLine="622" d="M3888.7782,1134.0491 C3657.7082,1284.2191 3313.06,1508.21 3161.83,1606.49 " fill="none" id="GameEngine-backto-GameObserver" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="3898.84,1127.51,3891.6294,1127.4256,3888.7782,1134.0491,3895.9888,1134.1335,3898.84,1127.51" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to Deck-->
+        <g id="link_GameEngine_Deck">
+            <path codeLine="623" d="M4337.8271,1163.7095 C4486.4671,1270.4495 4684.11,1393.13 4889.5,1458 C5078.52,1517.7 5607.77,1418.99 5779.5,1518 C5964.09,1624.43 6077.13,1861.09 6127.86,1991.82 " fill="none" id="GameEngine-backto-Deck" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4328.08,1156.71,4330.6204,1163.4588,4337.8271,1163.7095,4335.2867,1156.9607,4328.08,1156.71" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to Card-->
+        <g id="link_GameEngine_Card">
+            <path codeLine="624" d="M4337.8682,1162.0601 C4486.7282,1268.2801 4684.58,1391.02 4889.5,1458 C5034.95,1505.54 5469.39,1407.74 5575.5,1518 C5861.24,1814.91 5739.82,3177.19 5695.88,3587.94 " fill="none" id="GameEngine-backto-Card" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="4328.1,1155.09,4330.6607,1161.8311,4337.8682,1162.0601,4335.3075,1155.319,4328.1,1155.09" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to DiscardPile-->
+        <g id="link_GameEngine_DiscardPile">
+            <path codeLine="625" d="M4337.9538,1163.3103 C4486.6538,1269.8803 4684.3,1392.53 4889.5,1458 C5063.35,1513.47 5569.12,1400.21 5708.5,1518 C5803.92,1598.64 5740.53,1671.06 5775.5,1791 C5871.5,2120.29 6011.94,2507.37 6064.57,2649.79 " fill="none" id="GameEngine-backto-DiscardPile" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4328.2,1156.32,4330.7468,1163.0664,4337.9538,1163.3103,4335.407,1156.5639,4328.2,1156.32" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to TurnManager-->
+        <g id="link_GameEngine_TurnManager">
+            <path codeLine="626" d="M4118.5764,1470.3193 C4118.7964,1491.2093 4118.88,1499.22 4119.07,1517.93 " fill="none" id="GameEngine-backto-TurnManager" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4118.45,1458.32,4114.5134,1464.3618,4118.5764,1470.3193,4122.513,1464.2775,4118.45,1458.32" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameEngine to GameState-->
+        <g id="link_GameEngine_GameState">
+            <path codeLine="627" d="M3888.0766,1114.812 C3694.2466,1219.722 3409.26,1363.42 3137.5,1458 C3022.63,1497.98 2959.49,1435.09 2870.5,1518 C2777.81,1604.36 2850.62,1680.59 2788.5,1791 C2777.13,1811.22 2764.13,1831.21 2750.15,1850.69 " fill="none" id="GameEngine-backto-GameState" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="3898.63,1109.1,3891.4493,1108.4382,3888.0766,1114.812,3895.2573,1115.4738,3898.63,1109.1" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link GameEngine to Move-->
+        <g id="link_GameEngine_Move">
+            <path codeLine="629" d="M4328.1,1155.09 C4476.96,1261.31 4684.58,1391.02 4889.5,1458 C5034.95,1505.54 5472.12,1405.18 5575.5,1518 C5791.65,1753.88 5534.8651,2748.7028 5421.4051,3144.0628 " fill="none" id="GameEngine-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5419.75,3149.83,5426.0774,3142.2826,5421.1292,3145.024,5418.3878,3140.0758,5419.75,3149.83" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link GameObserver to GameState-->
+        <g id="link_GameObserver_GameState">
+            <path codeLine="630" d="M3027.26,1702.68 C2978.34,1739.76 2911.0316,1790.7756 2836.6516,1847.1556 " fill="none" id="GameObserver-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2831.87,1850.78,2841.4587,1848.5311,2835.8546,1847.7596,2836.6261,1842.1556,2831.87,1850.78" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link GameObserver to Player-->
+        <g id="link_GameObserver_Player">
+            <path codeLine="631" d="M3164.06,1702.62 C3208.04,1729.7 3265.16,1763.66 3317.5,1791 C3374.62,1820.84 3410.62,1799.61 3449.5,1851 C3575.9,2018.07 3434.39,2126.02 3520.5,2317 C3570.69,2428.31 3657.6989,2528.9958 3730.7589,2601.7658 " fill="none" id="GameObserver-to-Player" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3735.01,2606,3731.4562,2596.8147,3731.4674,2602.4715,3725.8106,2602.4828,3735.01,2606" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link GameObserver to ScoreBoard-->
+        <g id="link_GameObserver_ScoreBoard">
+            <path codeLine="632" d="M3159.06,1702.71 C3203.07,1731.07 3261.95,1766.32 3317.5,1791 C3399.98,1827.64 3435.17,1802.84 3511.5,1851 C3559.12,1881.04 3599.0701,1919.7975 3634.5201,1960.8775 " fill="none" id="GameObserver-to-ScoreBoard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3638.44,1965.42,3635.5884,1955.993,3635.1734,1961.6346,3629.5318,1961.2196,3638.44,1965.42" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link MoveProvider to GameState-->
+        <g id="link_MoveProvider_GameState">
+            <path codeLine="633" d="M5294.89,1685 C5236.56,1717.93 5135.72,1769.4 5041.5,1791 C4611.35,1889.62 3487.07,1754.23 3056.5,1851 C3050.73,1852.3 3050.7773,1852.2208 3044.9873,1853.6408 " fill="none" id="MoveProvider-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3039.16,1855.07,3048.8537,1856.8111,3044.0161,1853.879,3046.9482,1849.0414,3039.16,1855.07" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link MoveProvider to Hand-->
+        <g id="link_MoveProvider_Hand">
+            <path codeLine="634" d="M5323.53,1685.07 C5242.31,1799.15 4947.13,2209.58 4828.5,2317 C4791.48,2350.52 4772.78,2346.17 4733.5,2377 C4401.18,2637.82 4438.99,2873.42 4049.5,3037 C3827.32,3130.31 2120.57,3066.71 1881.5,3097 C1586.95,3134.31 1255.0728,3221.2644 1075.4628,3272.1544 " fill="none" id="MoveProvider-to-Hand" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="1069.69,3273.79,1079.4396,3275.1851,1074.5006,3272.427,1077.2587,3267.4881,1069.69,3273.79" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link MoveProvider to RuleSet-->
+        <g id="link_MoveProvider_RuleSet">
+            <path codeLine="635" d="M5342.54,1685.23 C5329.58,1854.54 5240.62,2701.19 4741.5,3037 C4419.42,3253.7 3325.0593,3300.8482 2719.7593,3310.1082 " fill="none" id="MoveProvider-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2713.76,3310.2,2722.8201,3314.0619,2718.7594,3310.1235,2722.6978,3306.0628,2713.76,3310.2" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link MoveProvider to Move-->
+        <g id="link_MoveProvider_Move">
+            <path codeLine="636" d="M5344.99,1685.3 C5347.86,1861.72 5362.6422,2768.4008 5368.7622,3143.8708 " fill="none" id="MoveProvider-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5368.86,3149.87,5372.7128,3140.806,5368.7785,3144.8707,5364.7139,3140.9364,5368.86,3149.87" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RuleValidator to Move-->
+        <g id="link_RuleValidator_Move">
+            <path codeLine="637" d="M1992.22,1746.68 C1965.7,1907.9 1922.92,2234.15 1994.5,2317 C2054.56,2386.51 2316.24,2348.3 2403.5,2377 C2995.82,2571.79 3050.33,2838.74 3641.5,3037 C4155.08,3209.23 4785.5348,3274.2592 5125.2148,3298.1392 " fill="none" id="RuleValidator-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5131.2,3298.56,5122.5027,3293.9387,5126.2123,3298.2094,5121.9416,3301.919,5131.2,3298.56" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RuleValidator to GameState-->
+        <g id="link_RuleValidator_GameState">
+            <path codeLine="638" d="M2118.78,1746.69 C2156.29,1777.71 2195.466,1810.1066 2240.166,1847.0666 " fill="none" id="RuleValidator-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2244.79,1850.89,2240.4028,1842.0722,2240.9366,1847.7039,2235.305,1848.2376,2244.79,1850.89" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RuleValidator to Hand-->
+        <g id="link_RuleValidator_Hand">
+            <path codeLine="639" d="M1820.06,1746.57 C1784.98,1762.23 1748.39,1777.71 1713.5,1791 C1628.36,1823.42 1584.58,1789.36 1517.5,1851 C1307.52,2043.96 1057.5876,2891.4794 972.7076,3196.6994 " fill="none" id="RuleValidator-to-Hand" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="971.1,3202.48,977.3651,3194.8808,972.4396,3197.6628,969.6576,3192.7373,971.1,3202.48" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RuleValidator to RuleSet-->
+        <g id="link_RuleValidator_RuleSet">
+            <path codeLine="640" d="M1871.64,1746.57 C1838.95,1775.71 1808.37,1810.96 1790.5,1851 C1706.07,2040.12 1657.46,2158.27 1790.5,2317 C1888.5,2433.93 2019.94,2269.79 2128.5,2377 C2179.36,2427.23 2242.0222,2830.956 2277.7922,3090.946 " fill="none" id="RuleValidator-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2278.61,3096.89,2281.346,3087.4288,2277.9285,3091.9367,2273.4206,3088.5192,2278.61,3096.89" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link RuleValidator to Card-->
+        <g id="link_RuleValidator_Card">
+            <path codeLine="641" d="M1832.8,1746.52 C1786.32,1775.81 1738.56,1811.16 1700.5,1851 C1607.48,1948.39 1434.11,2246.85 1399.5,2377 C1267.28,2874.28 1125.07,3203.61 1524.5,3528 C1679.38,3653.78 4657.1004,3694.5849 5472.2404,3703.4349 " fill="none" id="RuleValidator-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5478.24,3703.5,5469.284,3699.4025,5473.2403,3703.4457,5469.1971,3707.4021,5478.24,3703.5" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link ScoreCalculator to Player-->
+        <g id="link_ScoreCalculator_Player">
+            <path codeLine="642" d="M3286.76,2123.76 C3326.96,2170.31 3397.01,2250.43 3459.5,2317 C3553.59,2417.23 3660.1798,2524.0351 3738.8898,2601.7251 " fill="none" id="ScoreCalculator-to-Player" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3743.16,2605.94,3739.5646,2596.7709,3739.6015,2602.4276,3733.9447,2602.4645,3743.16,2605.94" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link TurnManager to Player-->
+        <g id="link_TurnManager_Player">
+            <path codeLine="643" d="M4137.17,1803.0807 C4148.22,1939.3407 4151.61,2141.73 4096.5,2317 C4062.63,2424.72 3990.33,2531.38 3931.99,2605.68 " fill="none" id="TurnManager-backto-Player" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="4136.2,1791.12,4132.6981,1797.4237,4137.17,1803.0807,4140.6719,1796.777,4136.2,1791.12" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link UnoCallManager to Player-->
+        <g id="link_UnoCallManager_Player">
+            <path codeLine="644" d="M4254.1668,2203.73 C4225.0268,2242.81 4198.74,2277.36 4167.5,2317 C4088.95,2416.67 3996.28,2527.99 3930.57,2605.93 " fill="none" id="UnoCallManager-backto-Player" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="4261.34,2194.11,4254.5467,2196.529,4254.1668,2203.73,4260.9601,2201.3111,4261.34,2194.11" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link EmptyDeckException to UnoException-->
+        <g id="link_EmptyDeckException_UnoException">
+            <path codeLine="645" d="M8305.39,271.2 C8326.98,321.92 8371.93,409.82 8439.5,456 C8542.06,526.1 8617.9,435.48 8712.5,516 C8843.31,627.34 8880.7044,825.3359 8892.0544,920.7759 " fill="none" id="EmptyDeckException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="8894.18,938.65,8898.0124,920.0674,8886.0963,921.4845,8894.18,938.65" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link GameStalledException to UnoException-->
+        <g id="link_GameStalledException_UnoException">
+            <path codeLine="646" d="M8610.94,271.39 C8633.94,325.94 8676.91,428.32 8712.5,516 C8775.13,670.29 8840.5612,837.2997 8873.6212,922.0897 " fill="none" id="GameStalledException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="8880.16,938.86,8879.2113,919.9101,8868.0311,924.2693,8880.16,938.86" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link InvalidCardException to UnoException-->
+        <g id="link_InvalidCardException_UnoException">
+            <path codeLine="647" d="M8898.5,271.16 C8898.5,397.88 8898.5,782.42 8898.5,920.77 " fill="none" id="InvalidCardException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="8898.5,938.77,8904.5,920.77,8892.5,920.77,8898.5,938.77" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link InvalidConfigurationException to UnoException-->
+        <g id="link_InvalidConfigurationException_UnoException">
+            <path codeLine="648" d="M9207.77,271.16 C9152.95,397.88 8985.9377,783.9 8926.0777,922.25 " fill="none" id="InvalidConfigurationException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="8918.93,938.77,8931.5844,924.6326,8920.5711,919.8674,8918.93,938.77" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link InvalidMoveException to UnoException-->
+        <g id="link_InvalidMoveException_UnoException">
+            <path codeLine="649" d="M9529.21,271.02 C9500.99,316.66 9451.06,394.3 9401.5,456 C9248.97,645.89 9055.3083,836.6288 8961.4983,926.3488 " fill="none" id="InvalidMoveException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="8948.49,938.79,8965.6454,930.6849,8957.3513,922.0127,8948.49,938.79" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link ActionCard to ColorCard-->
+        <g id="link_ActionCard_ColorCard">
+            <path codeLine="650" d="M6745.5,2764.23 C6745.5,2882.3 6745.5,3136.17 6745.5,3246.09 " fill="none" id="ActionCard-to-ColorCard" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="6745.5,3264.09,6751.5,3246.09,6739.5,3246.09,6745.5,3264.09" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link ActionCard to Card-->
+        <g id="link_ActionCard_Card">
+            <path codeLine="651" d="M6705.43,2764.01 C6655.13,2837.06 6569.83,2970.5 6523.5,3097 C6456.5,3279.94 6578.09,3387.13 6443.5,3528 C6367.88,3607.15 6091.1489,3656.2589 5892.5089,3682.3389 " fill="none" id="ActionCard-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5886.56,3683.12,5896.0041,3685.9144,5891.5175,3682.4691,5894.9627,3677.9825,5886.56,3683.12" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link Card to Card-->
+        <g id="link_Card_Card">
+            <path codeLine="652" d="M5886.91,3645.53 C5908.01,3657.51 5921.5,3677.83 5921.5,3706.5 C5921.5,3735.17 5913.2277,3752.5276 5892.1277,3764.5076 " fill="none" id="Card-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5886.91,3767.47,5896.7114,3766.5048,5891.258,3765.0013,5892.7615,3759.5479,5886.91,3767.47" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link CardFactory to NumberCard-->
+        <g id="link_CardFactory_NumberCard">
+            <path codeLine="653" d="M7607.37,1791.26 C7622.63,1809.66 7635.87,1829.63 7645.5,1851 C7730.57,2039.83 7724.39,2125.5 7645.5,2317 C7638.11,2334.95 7487.4627,2484.008 7376.1727,2592.688 " fill="none" id="CardFactory-to-NumberCard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="7371.88,2596.88,7381.1137,2593.4538,7375.4572,2593.3867,7375.5243,2587.7302,7371.88,2596.88" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link CardFactory to SkipCard-->
+        <g id="link_CardFactory_SkipCard">
+            <path codeLine="654" d="M7267.09,1791.06 C7245.12,1810.86 7223.04,1831.24 7202.5,1851 C7138.35,1912.69 7072.1117,1983.4647 7028.4117,2031.1947 " fill="none" id="CardFactory-to-SkipCard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="7024.36,2035.62,7033.3878,2031.6831,7027.7364,2031.9322,7027.4873,2026.2808,7024.36,2035.62" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link CardFactory to ReverseCard-->
+        <g id="link_CardFactory_ReverseCard">
+            <path codeLine="655" d="M7229.43,1685.06 C7090.71,1712.48 6904.09,1762.79 6759.5,1851 C6680.2,1899.38 6613.8857,1978.5519 6574.8857,2031.1019 " fill="none" id="CardFactory-to-ReverseCard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="6571.31,2035.92,6579.8857,2031.0767,6574.2898,2031.9049,6573.4616,2026.309,6571.31,2035.92" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link CardFactory to DrawTwoCard-->
+        <g id="link_CardFactory_DrawTwoCard">
+            <path codeLine="656" d="M7424.5,1791.06 C7424.5,1870.78 7424.5,1961.34 7424.5,2020.97 " fill="none" id="CardFactory-to-DrawTwoCard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="7424.5,2026.97,7428.5,2017.97,7424.5,2021.97,7420.5,2017.97,7424.5,2026.97" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link CardFactory to WildCard-->
+        <g id="link_CardFactory_WildCard">
+            <path codeLine="657" d="M7619.58,1671.05 C7740.75,1691.96 7887.76,1740.24 7965.5,1851 C8137.15,2095.54 7956.0001,2468.8997 7864.1701,2627.2397 " fill="none" id="CardFactory-to-WildCard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="7861.16,2632.43,7869.1354,2626.6513,7863.6684,2628.1048,7862.215,2622.6378,7861.16,2632.43" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link CardFactory to WildDrawFourCard-->
+        <g id="link_CardFactory_WildDrawFourCard">
+            <path codeLine="658" d="M7619.56,1773.05 C7650.95,1796.64 7681.59,1822.91 7707.5,1851 C7753.23,1900.58 7787.5748,1962.996 7810.9948,2012.516 " fill="none" id="CardFactory-to-WildDrawFourCard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="7813.56,2017.94,7813.3282,2008.0939,7811.4223,2013.42,7806.0962,2011.5142,7813.56,2017.94" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link CardFactory to Deck-->
+        <g id="link_CardFactory_Deck">
+            <path codeLine="659" d="M7229.39,1671.59 C6952.88,1697.44 6464.16,1755.26 6316.5,1851 C6264.47,1884.74 6228.13,1937.1087 6201.94,1986.5187 " fill="none" id="CardFactory-to-Deck" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="6199.13,1991.82,6206.8792,1985.7413,6201.4717,1987.4022,6199.8108,1981.9947,6199.13,1991.82" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link ColorCard to Card-->
+        <g id="link_ColorCard_Card">
+            <path codeLine="660" d="M6708.3,3360.66 C6666.54,3410.22 6594.14,3486.61 6514.5,3528 C6316.28,3631.01 6079.764,3672.4033 5904.744,3690.5533 " fill="none" id="ColorCard-to-Card" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="5886.84,3692.41,5905.3629,3696.5213,5904.1251,3684.5853,5886.84,3692.41" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link Deck to Pile-->
+        <g id="link_Deck_Pile">
+            <path codeLine="661" d="M6191.22,2176.08 C6209.35,2233.04 6230.27,2308.37 6239.5,2377 C6278.6,2667.72 6306.79,2751.49 6239.5,3037 C6225.94,3094.54 6207.0811,3138.0328 6180.2111,3186.6928 " fill="none" id="Deck-to-Pile" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="6171.51,3202.45,6185.4635,3189.5931,6174.9587,3183.7924,6171.51,3202.45" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link Deck to DiscardPile-->
+        <g id="link_Deck_DiscardPile">
+            <path codeLine="662" d="M6148.62,2176.3 C6133.09,2306.6 6105.75,2536.0722 6092.93,2643.6522 " fill="none" id="Deck-to-DiscardPile" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="6092.22,2649.61,6097.2569,2641.1466,6092.8116,2644.6451,6089.3131,2640.1999,6092.22,2649.61" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DiscardPile to Pile-->
+        <g id="link_DiscardPile_Pile">
+            <path codeLine="663" d="M6087.08,2764.23 C6089.89,2863.94 6095.2834,3055.3371 6098.9134,3184.2571 " fill="none" id="DiscardPile-to-Pile" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="6099.42,3202.25,6104.911,3184.0883,6092.9158,3184.426,6099.42,3202.25" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DiscardPile to Card-->
+        <g id="link_DiscardPile_Card">
+            <path codeLine="664" d="M6059.06,2764.23 C6023.98,2839.45 5960.76,2977.27 5911.5,3097 C5841.99,3265.98 5770.8546,3458.9155 5726.4546,3582.0955 " fill="none" id="DiscardPile-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5724.42,3587.74,5731.2348,3580.6296,5726.1155,3583.0362,5723.7088,3577.9169,5724.42,3587.74" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DrawTwoCard to ActionCard-->
+        <g id="link_DrawTwoCard_ActionCard">
+            <path codeLine="665" d="M7385.34,2141.02 C7345.34,2194.09 7278.46,2272.14 7202.5,2317 C7113.02,2369.85 7061.74,2317.54 6976.5,2377 C6875.9,2447.17 6812.225,2559.7783 6777.385,2633.6883 " fill="none" id="DrawTwoCard-to-ActionCard" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="6769.71,2649.97,6782.8122,2636.2466,6771.9577,2631.1299,6769.71,2649.97" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link DrawTwoCard to Card-->
+        <g id="link_DrawTwoCard_Card">
+            <path codeLine="666" d="M7383.07,2141.29 C7342.26,2193.24 7275.57,2269.33 7202.5,2317 C7137.15,2359.64 7084.21,2314.5 7037.5,2377 C6960.79,2479.63 7053.61,3434.03 6966.5,3528 C6894.31,3605.88 6236.553,3664.9592 5892.803,3690.8592 " fill="none" id="DrawTwoCard-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5886.82,3691.31,5896.0951,3694.6225,5891.8059,3690.9343,5895.494,3686.6451,5886.82,3691.31" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link NumberCard to ColorCard-->
+        <g id="link_NumberCard_ColorCard">
+            <path codeLine="667" d="M7166.42,2817.29 C7053.16,2950.27 6878.6708,3155.1363 6797.3208,3250.6563 " fill="none" id="NumberCard-to-ColorCard" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="6785.65,3264.36,6801.8887,3254.5466,6792.7529,3246.766,6785.65,3264.36" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link NumberCard to Card-->
+        <g id="link_NumberCard_Card">
+            <path codeLine="668" d="M7263.78,2817.29 C7264.25,2995.7 7236.75,3347.68 7028.5,3528 C6861.9,3672.26 6226.4894,3700.395 5892.8294,3705.125 " fill="none" id="NumberCard-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5886.83,3705.21,5895.8858,3709.082,5891.8295,3705.1391,5895.7724,3701.0828,5886.83,3705.21" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link ReverseCard to ActionCard-->
+        <g id="link_ReverseCard_ActionCard">
+            <path codeLine="669" d="M6554.23,2132.19 C6591.73,2244.7 6680.5975,2511.2938 6721.0175,2632.5438 " fill="none" id="ReverseCard-to-ActionCard" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="6726.71,2649.62,6726.7095,2630.6463,6715.3254,2634.4413,6726.71,2649.62" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link ReverseCard to Card-->
+        <g id="link_ReverseCard_Card">
+            <path codeLine="670" d="M6507.53,2132.27 C6472.65,2188.17 6417.45,2285.25 6391.5,2377 C6321.63,2624.01 6456.21,3329.45 6293.5,3528 C6241.38,3591.6 6049.14,3640.1166 5892.44,3670.5366 " fill="none" id="ReverseCard-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5886.55,3671.68,5896.1473,3673.8916,5891.4584,3670.7271,5894.6228,3666.0382,5886.55,3671.68" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link SkipCard to ActionCard-->
+        <g id="link_SkipCard_ActionCard">
+            <path codeLine="671" d="M6963.57,2132.19 C6920.81,2244.7 6819.3945,2511.5441 6773.3145,2632.7941 " fill="none" id="SkipCard-to-ActionCard" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="6766.92,2649.62,6778.9232,2634.9256,6767.7059,2630.6626,6766.92,2649.62" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link SkipCard to Card-->
+        <g id="link_SkipCard_Card">
+            <path codeLine="672" d="M6947.32,2132.27 C6907.54,2184.2 6837.29,2266.87 6759.5,2317 C6691.8,2360.63 6641.53,2316.38 6588.5,2377 C6373.35,2622.95 6501.35,2776.13 6439.5,3097 C6402.67,3288.07 6494.59,3385.11 6362.5,3528 C6298.31,3597.44 6068.4903,3646.8853 5892.4603,3675.8653 " fill="none" id="SkipCard-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5886.54,3676.84,5896.0702,3679.3249,5891.4736,3676.0278,5894.7707,3671.4311,5886.54,3676.84" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link WildCard to Card-->
+        <g id="link_WildCard_Card">
+            <path codeLine="673" d="M7781.56,2781.54 C7700.66,2947.43 7479.1,3350.14 7159.5,3528 C6945.74,3646.96 6257.5481,3686.4068 5904.7681,3699.2168 " fill="none" id="WildCard-to-Card" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="5886.78,3699.87,5904.9859,3705.2129,5904.5504,3693.2208,5886.78,3699.87" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link WildDrawFourCard to WildCard-->
+        <g id="link_WildDrawFourCard_WildCard">
+            <path codeLine="674" d="M7838.77,2150.28 C7833.89,2266.75 7824.472,2491.6057 7819.352,2614.0457 " fill="none" id="WildDrawFourCard-to-WildCard" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="7818.6,2632.03,7825.3468,2614.2964,7813.3573,2613.795,7818.6,2632.03" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameState to Player-->
+        <g id="link_GameState_Player">
+            <path codeLine="675" d="M3004.24,2322.2674 C3233.68,2431.2174 3486.12,2548.8 3658.73,2626.71 " fill="none" id="GameState-backto-Player" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="2993.4,2317.12,2997.1042,2323.307,3004.24,2322.2674,3000.5358,2316.0804,2993.4,2317.12" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameState to Player-->
+        <g id="link_GameState_Player">
+            <path codeLine="677" d="M3029.7584,2322.2283 C3253.0984,2427.2983 3492.82,2540.08 3658.93,2618.23 " fill="none" id="GameState-backto-Player-1" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="3018.9,2317.12,3022.6264,2323.2936,3029.7584,2322.2283,3026.032,2316.0547,3018.9,2317.12" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link Player to GameState-->
+        <g id="link_Player_GameState">
+            <path codeLine="693" d="M3658.64,2608.82 C3497.41,2530.2 3262.5585,2418.7843 3044.6185,2317.2243 " fill="none" id="Player-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3039.18,2314.69,3045.6482,2322.1172,3043.7121,2316.8019,3049.0273,2314.8658,3039.18,2314.69" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GameState to Card-->
+        <g id="link_GameState_Card">
+            <path codeLine="676" d="M2000.1823,2176.1425 C1782.2623,2225.1425 1575.22,2291.03 1510.5,2377 C1334.07,2611.34 1417.24,2758.89 1510.5,3037 C1597.46,3296.32 1639.55,3400.44 1881.5,3528 C2200.16,3696.01 4735.28,3706.58 5478.44,3706.03 " fill="none" id="GameState-backto-Card" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="2011.89,2173.51,2005.1587,2170.9237,2000.1823,2176.1425,2006.9137,2178.7288,2011.89,2173.51" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link Move to Card-->
+        <g id="link_Move_Card">
+            <path codeLine="678" d="M5507.2471,3484.6017 C5537.1971,3522.3617 5561.08,3552.46 5589.18,3587.87 " fill="none" id="Move-backto-Card" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5499.79,3475.2,5500.3847,3482.3865,5507.2471,3484.6017,5506.6524,3477.4151,5499.79,3475.2" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link Move to Move-->
+        <g id="link_Move_Move">
+            <path codeLine="679" d="M5611.93,3254.32 C5633.18,3266.56 5646.5,3285.95 5646.5,3312.5 C5646.5,3339.05 5638.3792,3355.4453 5617.1292,3367.6853 " fill="none" id="Move-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5611.93,3370.68,5621.7253,3369.654,5616.2627,3368.1844,5617.7323,3362.7218,5611.93,3370.68" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link ScoreBoard to Player-->
+        <g id="link_ScoreBoard_Player">
+            <path codeLine="680" d="M3750.4873,2214.3219 C3773.0173,2330.8819 3804.88,2495.78 3826.15,2605.86 " fill="none" id="ScoreBoard-backto-Player" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="3748.21,2202.54,3745.4214,2209.1901,3750.4873,2214.3219,3753.276,2207.6718,3748.21,2202.54" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AIPlayer to Player-->
+        <g id="link_AIPlayer_Player">
+            <path codeLine="681" d="M3105.53,1061.52 C3359.45,1182.12 3816.74,1449.4 3929.5,1851 C4003.99,2116.3 3932.3769,2426.7375 3883.8769,2588.5875 " fill="none" id="AIPlayer-to-Player" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="3878.71,2605.83,3889.6244,2590.3098,3878.1294,2586.8652,3878.71,2605.83" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link AIPlayer to AIStrategy-->
+        <g id="link_AIPlayer_AIStrategy">
+            <path codeLine="682" d="M2737.344,1066.0858 C2496.004,1163.6058 2073.27,1339.7 1713.5,1518 C1652.24,1548.36 1584.48,1586.73 1536.28,1614.88 " fill="none" id="AIPlayer-backto-AIStrategy" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="2748.47,1061.59,2741.4084,1060.1292,2737.344,1066.0858,2744.4056,1067.5466,2748.47,1061.59" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AIPlayer to GameState-->
+        <g id="link_AIPlayer_GameState">
+            <path codeLine="683" d="M2917.09,1061.74 C2878.24,1233.94 2779.45,1657.99 2719.5,1791 C2710.5,1810.98 2703.1124,1825.8698 2692.0424,1845.7198 " fill="none" id="AIPlayer-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2689.12,1850.96,2696.997,1845.0479,2691.5553,1846.5932,2690.0101,1841.1514,2689.12,1850.96" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AIPlayer to RuleSet-->
+        <g id="link_AIPlayer_RuleSet">
+            <path codeLine="684" d="M2898.66,1061.73 C2818.39,1222.88 2603.94,1606.77 2302.5,1791 C2183.5,1863.73 2083.19,1743.37 1994.5,1851 C1862.79,2010.84 1867.88,2153.11 1994.5,2317 C2059.09,2400.6 2156.32,2296.31 2224.5,2377 C2391.89,2575.11 2383.6375,2882.4345 2352.8175,3090.9145 " fill="none" id="AIPlayer-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2351.94,3096.85,2357.2132,3088.5317,2352.6712,3091.9038,2349.2992,3087.3618,2351.94,3096.85" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link AIPlayer to Move-->
+        <g id="link_AIPlayer_Move">
+            <path codeLine="685" d="M3051.95,1061.66 C3226.65,1166.76 3566.78,1358.08 3881.5,1458 C4046.56,1510.41 4118.99,1427.27 4266.5,1518 C4585.8,1714.4 5099.7089,2740.9283 5292.8389,3144.2883 " fill="none" id="AIPlayer-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5295.43,3149.7,5295.1511,3139.8551,5293.2707,3145.1903,5287.9355,3143.3099,5295.43,3149.7" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link Hand to Card-->
+        <g id="link_Hand_Card">
+            <path codeLine="686" d="M1079.8421,3416.6702 C1146.7321,3461.3002 1222.06,3503.18 1306.5,3528 C1708.91,3646.3 4668.71,3692.54 5478.31,3703.05 " fill="none" id="Hand-backto-Card" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="1069.86,3410.01,1072.631,3416.6675,1079.8421,3416.6702,1077.0711,3410.0127,1069.86,3410.01" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link HumanPlayer to Player-->
+        <g id="link_HumanPlayer_Player">
+            <path codeLine="687" d="M5110.55,1070.69 C5127.03,1220.99 5145.87,1546.04 5041.5,1791 C4853.14,2233.1 4335.2269,2504.9883 4048.7869,2627.1583 " fill="none" id="HumanPlayer-to-Player" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="4032.23,2634.22,4051.1408,2632.6773,4046.433,2621.6393,4032.23,2634.22" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link HumanPlayer to MoveProvider-->
+        <g id="link_HumanPlayer_MoveProvider">
+            <path codeLine="688" d="M5134.0556,1081.8712 C5188.9656,1231.0312 5298.13,1527.53 5333.62,1623.95 " fill="none" id="HumanPlayer-backto-MoveProvider" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5129.91,1070.61,5128.2291,1077.6224,5134.0556,1081.8712,5135.7365,1074.8587,5129.91,1070.61" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link HumanPlayer to GameState-->
+        <g id="link_HumanPlayer_GameState">
+            <path codeLine="689" d="M5002.64,1070.7 C4866.31,1181.57 4605.33,1374.16 4345.5,1458 C4155.59,1519.28 3616.53,1408.8 3449.5,1518 C3335.03,1592.84 3415.3,1706.83 3307.5,1791 C3217.09,1861.59 3165.26,1814.56 3056.5,1851 C3050.78,1852.92 3050.7021,1852.9138 3044.9321,1854.9038 " fill="none" id="HumanPlayer-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3039.26,1856.86,3049.0724,1857.7071,3043.9868,1855.2298,3046.464,1850.1442,3039.26,1856.86" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link HumanPlayer to RuleSet-->
+        <g id="link_HumanPlayer_RuleSet">
+            <path codeLine="690" d="M5187.55,1070.65 C5313.78,1191.51 5535.43,1413.41 5575.5,1518 C5618.91,1631.3 5601.76,1672.54 5575.5,1791 C5509.38,2089.27 5243.48,2859.95 4994.5,3037 C4812.88,3166.15 3425.7417,3254.5049 2719.8017,3291.6249 " fill="none" id="HumanPlayer-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2713.81,3291.94,2723.0076,3295.4619,2718.8031,3291.6775,2722.5875,3287.4729,2713.81,3291.94" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link HumanPlayer to Move-->
+        <g id="link_HumanPlayer_Move">
+            <path codeLine="691" d="M5152.09,1070.91 C5225.66,1179.26 5370.06,1366.01 5544.5,1458 C5694.58,1537.14 5811.36,1388.95 5921.5,1518 C6039.48,1656.24 5986.96,2392.56 5637.5,3037 C5615.83,3076.96 5590.7185,3110.7255 5559.6885,3145.2855 " fill="none" id="HumanPlayer-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5555.68,3149.75,5564.6691,3145.7256,5559.0204,3146.0296,5558.7164,3140.3809,5555.68,3149.75" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link Player to Hand-->
+        <g id="link_Player_Hand">
+            <path codeLine="692" d="M3647.1794,2745.322 C3297.7894,2811.462 2532.96,2958.19 1881.5,3097 C1590.5,3159.01 1250.43,3238.32 1069.72,3281.01 " fill="none" id="Player-backto-Hand" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="3658.97,2743.09,3652.3307,2740.2758,3647.1794,2745.322,3653.8187,2748.1362,3658.97,2743.09" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link Player to RuleSet-->
+        <g id="link_Player_RuleSet">
+            <path codeLine="694" d="M3658.71,2781.25 C3425.52,2872.69 3025.6559,3029.4896 2719.3859,3149.5896 " fill="none" id="Player-to-RuleSet" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2713.8,3151.78,2723.6391,3152.2183,2718.4549,3149.9546,2720.7185,3144.7704,2713.8,3151.78" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link Player to Move-->
+        <g id="link_Player_Move">
+            <path codeLine="695" d="M4032.24,2781.85 C4308.66,2891.17 4821.2105,3093.8734 5125.6205,3214.2634 " fill="none" id="Player-to-Move" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5131.2,3216.47,5124.3018,3209.4404,5126.5504,3214.6312,5121.3597,3216.8797,5131.2,3216.47" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link GamePanel to Move-->
+        <g id="link_GamePanel_Move">
+            <path codeLine="696" d="M8149.0417,3028.5254 C8140.3217,3033.8754 8141.62,3032.53 8132.5,3037 C7910.78,3145.55 6153.32,3047.34 5911.5,3097 C5810.09,3117.83 5703.21,3156.43 5611.54,3195.2 " fill="none" id="GamePanel-backto-Move" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="8159.27,3022.25,8152.064,3021.9783,8149.0417,3028.5254,8156.2476,3028.7972,8159.27,3022.25" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link GamePanel to Card-->
+        <g id="link_GamePanel_Card">
+            <path codeLine="697" d="M8159.39,3011.52 C8150.49,3020.27 8141.51,3028.79 8132.5,3037 C7844.25,3299.56 7771.98,3394.92 7405.5,3528 C7130.88,3627.72 6286.4733,3678.037 5892.5833,3696.637 " fill="none" id="GamePanel-to-Card" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="5886.59,3696.92,5895.7687,3700.491,5891.5844,3696.6842,5895.3913,3692.4999,5886.59,3696.92" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link RulesPanel to RuleSet-->
+        <g id="link_RulesPanel_RuleSet">
+            <path codeLine="698" d="M5739.9617,1091.1613 C5778.2017,1423.5013 5857.34,2562.71 5214.5,3037 C5017.74,3182.17 3466.77,3264.41 2713.85,3296.14 " fill="none" id="RulesPanel-backto-RuleSet" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5738.59,1079.24,5735.3021,1085.6579,5739.9617,1091.1613,5743.2496,1084.7434,5738.59,1079.24" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link SwingUI to GameObserver-->
+        <g id="link_SwingUI_GameObserver">
+            <path codeLine="699" d="M4843.07,238.17 C4402.93,253.43 3530.4,309.6 3317.5,516 C3011.46,812.68 3228.35,1041.55 3137.5,1458 C3126.4,1508.88 3116.4326,1549.3245 3106.3026,1588.8145 " fill="none" id="SwingUI-to-GameObserver" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="none" points="3101.83,1606.25,3112.1144,1590.3054,3100.4907,1587.3237,3101.83,1606.25" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link SwingUI to MoveProvider-->
+        <g id="link_SwingUI_MoveProvider">
+            <path codeLine="700" d="M5282.19,456.34 C5292.5,475.78 5301.5,495.78 5308.5,516 C5453.2,933.74 5375.4681,1472.4631 5352.8281,1606.0331 " fill="none" id="SwingUI-to-MoveProvider" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="none" points="5349.82,1623.78,5358.7437,1607.0358,5346.9125,1605.0304,5349.82,1623.78" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to Move-->
+        <g id="link_SwingUI_Move">
+            <path codeLine="701" d="M5367.791,237.5554 C6089.211,265.5554 8072.5,451.58 8072.5,1653.5 C8072.5,1653.5 8072.5,1653.5 8072.5,2085 C8072.5,2296.88 8171.36,2889.24 8019.5,3037 C7934.85,3119.36 6010.17,3073.17 5894.5,3097 C5799.03,3116.67 5698.7,3152.05 5611.7,3188.47 " fill="none" id="SwingUI-backto-Move" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5355.8,237.09,5361.6404,241.3197,5367.791,237.5554,5361.9506,233.3257,5355.8,237.09" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to Move-->
+        <g id="link_SwingUI_Move">
+            <path codeLine="705" d="M5367.6524,236.9273 C6094.8924,262.8373 8107.5,442.78 8107.5,1653.5 C8107.5,1653.5 8107.5,1653.5 8107.5,2085 C8107.5,2296.88 8206.36,2889.24 8054.5,3037 C7969.85,3119.36 6045.17,3073.17 5929.5,3097 C5821.93,3119.16 5708.19,3161.27 5611.59,3202.35 " fill="none" id="SwingUI-backto-Move-1" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="5355.66,236.5,5361.5138,240.7111,5367.6524,236.9273,5361.7986,232.7162,5355.66,236.5" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to MenuPanel-->
+        <g id="link_SwingUI_MenuPanel">
+            <path codeLine="702" d="M5367.7301,242.6866 C6068.3201,271.1166 7967.39,361.61 8203.5,516 C8352.63,613.51 8423.49,827.64 8449.8,929.72 " fill="none" id="SwingUI-backto-MenuPanel" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5355.74,242.2,5361.5729,246.44,5367.7301,242.6866,5361.8973,238.4466,5355.74,242.2" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to RulesPanel-->
+        <g id="link_SwingUI_RulesPanel">
+            <path codeLine="703" d="M5325.923,465.1575 C5344.013,485.0975 5353.72,496.3 5370.5,516 C5478.53,642.82 5593.08,798.35 5662.21,894.83 " fill="none" id="SwingUI-backto-RulesPanel" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5317.86,456.27,5318.929,463.4014,5325.923,465.1575,5324.854,458.0261,5317.86,456.27" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to GamePanel-->
+        <g id="link_SwingUI_GamePanel">
+            <path codeLine="704" d="M5367.5162,238.2803 C6063.4062,255.7003 7938.55,320.4 8132.5,516 C8206.46,590.59 8200.14,1353.69 8212.5,1458 C8249.54,1770.72 8304.86,2125.56 8346.27,2376.72 " fill="none" id="SwingUI-backto-GamePanel" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5355.52,237.98,5361.418,242.1289,5367.5162,238.2803,5361.6182,234.1314,5355.52,237.98" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to RuleValidator-->
+        <g id="link_SwingUI_RuleValidator">
+            <path codeLine="706" d="M4831.3011,234.063 C4281.3211,241.533 3020.92,284.01 2667.5,516 C2278.99,771.03 2091.6,1340.02 2031.18,1562.17 " fill="none" id="SwingUI-backto-RuleValidator" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4843.3,233.9,4837.2462,229.9819,4831.3011,234.063,4837.3549,237.9811,4843.3,233.9" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to RuleSet-->
+        <g id="link_SwingUI_RuleSet">
+            <path codeLine="707" d="M5367.7976,248.8685 C5554.6876,274.6285 5784.2,340.73 5908.5,516 C6237.7,980.19 5913.8,2695.61 5458.5,3037 C5404.19,3077.72 3553.58,3219.28 2713.77,3281.63 " fill="none" id="SwingUI-backto-RuleSet" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5355.91,247.23,5361.3076,252.0118,5367.7976,248.8685,5362.4,244.0867,5355.91,247.23" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to GameEngine-->
+        <g id="link_SwingUI_GameEngine">
+            <path codeLine="708" d="M4831.6981,284.3271 C4675.6481,325.0071 4492.27,393.68 4355.5,516 C4346.09,524.41 4337,533.28 4328.21,542.52 " fill="none" id="SwingUI-backto-GameEngine" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="4843.31,281.3,4836.495,278.9429,4831.6981,284.3271,4838.5131,286.6842,4843.31,281.3" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--reverse link SwingUI to HumanPlayer-->
+        <g id="link_SwingUI_HumanPlayer">
+            <path codeLine="709" d="M5099.5,468.03 C5099.5,618.58 5099.5,796.5 5099.5,903.26 " fill="none" id="SwingUI-backto-HumanPlayer" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="5099.5,456.03,5095.5,462.03,5099.5,468.03,5103.5,462.03,5099.5,456.03" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link SwingUI to GameState-->
+        <g id="link_SwingUI_GameState">
+            <path codeLine="710" d="M4843.42,245.29 C4260.95,276.89 2875.8,367.01 2729.5,516 C2330.45,922.39 2700.3,1230.25 2600.5,1791 C2597.02,1810.58 2594.203,1824.921 2589.743,1845.131 " fill="none" id="SwingUI-to-GameState" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="2588.45,1850.99,2594.2955,1843.0635,2589.5275,1846.1075,2586.4835,1841.3395,2588.45,1850.99" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link SwingUI to Hand-->
+        <g id="link_SwingUI_Hand">
+            <path codeLine="711" d="M4843.31,243.96 C4154.06,276.52 2296.14,376.34 2058.5,516 C1620.83,773.21 1818.95,1153.83 1412.5,1458 C1343.63,1509.54 1294.93,1463.36 1228.5,1518 C1097.57,1625.69 1101.29,1692 1042.5,1851 C959.8,2074.68 960.17,2139.7 936.5,2377 C906.85,2674.25 922.0602,3021.342 933.1502,3196.182 " fill="none" id="SwingUI-to-Hand" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="933.53,3202.17,936.9523,3192.9348,933.2135,3197.18,928.9683,3193.4413,933.53,3202.17" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link SwingUI to Player-->
+        <g id="link_SwingUI_Player">
+            <path codeLine="712" d="M4924.2,456.26 C4911.7,475.99 4899.93,496.05 4889.5,516 C4671.62,932.59 4639.86,1056.44 4550.5,1518 C4533.6,1605.3 4566.06,2251.89 4505.5,2317 C4363.88,2469.26 4215.31,2262.86 4041.5,2377 C3960.22,2430.37 3910.0479,2524.561 3880.0779,2600.291 " fill="none" id="SwingUI-to-Player" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3877.87,2605.87,3884.9012,2598.9734,3879.7099,2601.2208,3877.4625,2596.0296,3877.87,2605.87" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link SwingUI to ScoreBoard-->
+        <g id="link_SwingUI_ScoreBoard">
+            <path codeLine="713" d="M4843.18,264.69 C4530.44,308.56 4025.49,395.65 3881.5,516 C3509.4,827.01 3547.52,1043.05 3449.5,1518 C3424.98,1636.83 3402.15,1679.29 3449.5,1791 C3464.46,1826.31 3484.71,1823.56 3511.5,1851 C3547.2,1887.56 3581.2191,1923.8531 3615.2191,1960.8331 " fill="none" id="SwingUI-to-ScoreBoard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3619.28,1965.25,3616.1332,1955.9174,3615.8959,1961.5693,3610.244,1961.332,3619.28,1965.25" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link ScoreFormatter to ScoreBoard-->
+        <g id="link_ScoreFormatter_ScoreBoard">
+            <path codeLine="714" d="M3600.9,1694.19 C3620.33,1754.82 3656.8985,1868.9464 3685.9685,1959.6364 " fill="none" id="ScoreFormatter-to-ScoreBoard" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+            <polygon fill="#181818" points="3687.8,1965.35,3688.8619,1955.5586,3686.2738,1960.5886,3681.2437,1958.0005,3687.8,1965.35" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--SRC=[pHjhSnl7xRj_nOtzXQf4ZPewqvJZg4DHT4IR4XMIifDqEfhJSIbUTBnZxY5PSPFVNc2VsCTHaX_JpdWitWABnM81BB2BhMxIV1ENyJfAihYg-dLTfbTDpKP9aS_Itrbqy6oLBbYKf6MIiMVFugkgBkEa5kXHNtxsHpFuMxFh- -ZZioXwSHjdwIAkYx8NJPkClLEVqVTHpkxijiuEzEXsuR_T1KjWiDFYbdMg6iZreX_YDPlXpxre5UUBNdG2_-z59H2OiLfGXnyxlGXxuT0LorXI3-9oqTbayNrybG6PSLhLhx3jS2zwCcNiXvGLEVokdiwWuG69NJLfjk0pJQ193499a1bjqkHcK6GWAJe2-v1apIBDhqLVv1DniCD7v2rD_e2fbYo_hbTa3C1By_hP7y-UoHMylYvPLQMtp5x1hoR6BWFbQA03fnsU_5wqJlF9PbFaBESyL9nhoVidYAIR50rGydhKSNdDHBj4rcDq0N1gk41yD0XltOr0uGyhbt728iSS_lm2UlqdiAE8da7d3e3W6oPhrlAOBLd-lrZArcKifFJwLqLJpultQTwBheeYOt5k5hDOBjCaZRFp0XegNrTXeBJgv_TQ8RAYOfnO3jCFIBHUWKglYcoXj4OEQIGr1UwAjIMchhOQhWULr0VmM1_5h_tfy7XF_lnvE1vFtgkl7wR3uPdwE1fV3AC_a6391-d9mRIJiyVctizjitlkV6MtzYHRqYB4WGP5laolXVZS4R0DEMKbgcibcHKgYnwm6wTKdmC8N5fcc8uxmbxKIdylsagTonmCIX92Mp9S8-3S4ExiU9mXHj-cxs4PLHE4XP3IFAr1qvKpuVe96lPtX0bVD4kAKhT_Ut309PLbnHqiQdB3rqDgCy3hic4QuRYCxruNJJd9yTVyhg2OopYhEEgoA1E6qmj2XO8ggT2F4EVAVngUGUv1NcLxEujxaS-OMgMHFNH7kuNToWU6-8GEjqMwi8nSHYZCxOyUZTcx3V8mDnErnwS0LnhRngNzGcE2nwEIx10l9WQsmM6n6mOKFMy5MWZxU0yie3NKQxMMFdK32YoueQ74r25j2rOb49tIhGzQwqBy3cs8m-KIdEQKLKLsoqfkWhkb-BAsBDzt1lob9jPatBajG0A1pITUOwYXLjFgPFdEONwTvipPUaxxFrrEX_FfQ3YxF1zEB-SNqpFb3FvwOAEEpYxxW_beSYPGJ_lpmKaloehycYCVN1uS78ojBXJzV38wcni_OxorSfN21HwskNP_SwjGbuyABjQP_YqZVjCWmlsd9mZCMikUkxQYdzqeEZPvCG3bFOtp-1exNbZVigFTA3eMLnKhRur4SDKcikrGzkkNPNpFeOUY4sh5UOgRyp5BRdIytrsa5MgS19aFxlcRCjVipSq7bwgZODYsZkjaDU5ICCRLBK7l5cVD-WhRPTp4CJ5GmZQnedo_IEgqoAjvVCDoeJAaTPokqzgqwbrOA6mdg2M-mO1HCROGPBWZrreeXk6Zj6xf0sf3afFTUB5Guk-ejH6IKSt4MV1mMJeGAhnTvNMbCb9T5SxhL4dNSLuOBnWHTwpjuTJ86G5QqYQMC162CQps40Ibm6bsx2aTI-roza6469MoWToiEUE4LXSySRFnMb5v9nk6OVL0IaU5-l5cazrJs38jgre7Xuf2oNvhM5NpL4SifPA6IMMwx0DBcjf5WAGFu0BBeiYD6MVkKtIG-BxoAAeOwcOChBw_XAJjyVskO8UT5sT5kOwpTdQM48LKAo7UEylw766xKbPjbSTDGYr2hcnrdoT2oPEcX4o_3eoI5tMwlB_Ou6PghRK0d4Bk3wwcinP_rHRguN4hGvkmfxC71k8uVD8rmOnX75-nh9FOARRPg4tIJ0rPfCr5ZcsAzq3YBGS2n0Vd8Oa5vn3UkLHVYqbKX_Eok8LqNZA9rl_fYRsL9fXTy2EDWJXveusVaEgf1L4KSU9SzRu8LRJvj6HyRI6yUvzcDc4heNTPEGv7KOyRUZU9SswxJmxcoBu9D7ZWFCajCdMnKJ-tzr_5rJav6NpwP2WlZx0OeIzSJo5aIPfCQqpNQUpO6oyF4EGXYsi2mLtTFIiaeOaOhpLYJFC5-w3zr0AqWs_w6Fd8dpgq84J3iGMVX7HmeidROaSudBiVoe6mcOwAIOW1XbWZ-bKoZF-iB2HUtCPvWlREDfMJvkrMD-dcZ7sedMrxImX0ufsEAsydKlrehURvyAm_dlzyEUXFZsSgaF-6Yvj1znA3Bz0lDPQCLq_YQeMjCbg5_HpiyFT7uQeJUgGDdBNkVhjW44UCvUUAjez9egfrNDvimIGqZ-Mqjf9Bu4VPZcdMjMArdLkABk656AutzJt6yyCF2TkWZZXv6-nQQPozWpK6sCNesEHXOoqwduYtMzaP8dYFB6EBpnapH6RBgAESksLqOvypQeZC8qRbftnD6IFwbnW-IEzXFd3J-WB3MsIsZ0gcz3cZqUx-A0yWuDxSLF0vNvN57UvWd37taezxHLnDnmM9ymHnb73vhZ- -66e_TA0OV65wsrkQSesu7xt30p3ZlrzKeBRp-mthLntOXcLgeqC8SfhlSAfvxDAXD2kjJ8ZZRt9V16aW3sEy371slxugCli42fgT6vdsgG5X5In0lE5E3jP3x7FEZHJX8N3S1QqGWSLPrIdg5RgxoTMli9FP_S21hWR5Wdc-3STz3I8iIlSUv9VXT28EYmQJyMIgpw7iovB9kJgiEhiuFHfEhQqeX2Qq9epsVZG-lXIu2k6bfNApUV_i67Qyo-FXuEtbRFJBq1oFVQSMkalcvCH0ISaW91CflASEUr5kZaz0JWOjG6C6MxslKB0eiZtGPIgYYL0l0Wfqb8UjeOu45EY8IgnoJFMx1KqTxL9qsXOIGGqXBO1mK-DXbZdn2jWcCgmDz8N-z0toSqt4jqToGvhSE5h-TZWylvnFpYtrRhcw4nFLl_nhkbr-A0m3pqMKaTn3GFAwBDQTjlC_unbAjexJN9gskc38uqsrAceTESx9pHAX8Xppnaw5I7W3KYJ73BjrVCFwMNQ4TxARpWrZcpbcEqBhhJe59r8oOnkrSpQ5usd__MN_T79XZfU_CG9iK-GjxlMpr44pR6pPuHVFqMtFTM33-pyvy7_mOn7xe9NFxb5kHMbeu1InPNFvAll8P-mOMk5U9A8quzVuDjvlwZJRbpeg4mZJxXsJStbLzYbcMl4GsTbqDqsbwbVcLXgs00tkhFbTcna8Pfg9BExLFoD8n5Y-WBpra7JSC7QZBNGZx6AkuW1-zBOJc15dTzKibndJPc-Gf0CWvnAOXlXMGxoyqCBM7U6hsuFQfWGVuStigpEXjYJ797aK48WglzLHvQxPsFul0ZDhHdJNVDWvljHpUieiFiDyzS6KZ9JfoGgz96exjN5bGuWCdAXx0-O73AD0p8qEkPF3SmTo-jLwd4HpMNFQVUuSaOSOvkTu3o_bNXHaTI_o6MqxArCkPEj1LVkf5DOOQ4xfNcre-baAwhB3jwNH5ufxFv7PVYjbpS8zNLkc-KBEBuSr8MVjPgwLAudWcj6JioUSobMMh08P8a6qP1SsOeBjIJEe5dOV8sHVMQmGhBrE0SyAX3NMaFMAStFCVyNnj6Legw9YkMjd2OmAR5Z6n1CXVdLWqwJdyV3ReuTmcvgTGMtKtO4bSNcrjnKjGFdH7H_3Pe0OlMFpW9906BOgO4IfDRQwA5oqM92dwYxNIuKHhWcR2JZd30F3nVOqtpxw5yKL7tNX1RYZqtZpIld2KLwpQtEKEqxp6xR00rr4eZ5OoQx1_FNPUy0o8T8IPKhkbUI6NoMu5g6hcZo29j25U4aLDOMkn0NKzKsSgi8PitZX-jTm_4XJA28X9Q3WQV0swVT7WeAKlIm2x96QNorRXMgvIRoWylliI6UYIq23I4vvWweWTGO7GPmqwpXt125KkkMkyi7xIRozaW632FfDcjXM2jELsXDEII7TjQlVYS4aHLv3BkpK0jD5VKpcG0DwEwcrmtE-uBMkFpPajwa1bp3LX3Mv6UvPzyHQ5gIFlNDk0uf2X31bfJMqhRC5tT8VgzEEn_8NrYBdD8XAZivMrMQ8wr9z4PKlZ4gzQ9DWMxWlkWkA8ZBs2ac_u5mVq1kaC8wRF5cfwTCMvxGI3uGwSNbTAJh_-hUNKsBtypXdcLl5ZgUaxqV7ynELQNptqaSu6Ov-E9cRCzG36U4FkE6zuLVHSXN4H-Tvz_bUDBl3Cg0Y1rfWClk3uTbyEDrH1- -DkC9kwJ_W6Bse-tp7IZEszJas0Q7i9WEpRPraCCU3W5vq8FfXhTssJdWThGT1JPcdDHxP1P5_Xedmsts1ZYfHRICU2JprAWAMzOrOEed6FuIcPyKrGEViGzqlMQmGr7T7iyUxXEdWpzTPSJUExukcxfYV- -FXw_bUz1tysz55YqTDNQDytuWVYfJuWXK0bEUgdl81N0nfeekpYS3_hKdh1phy22WHhtSJNT25pI1amK0fhverAr-XRU5EWw2eUnXzv4yirERUY-QOkS_afoX1WAW6Qmsn4CM9YtUrqNIA70T7AyvpSG66LLwGuRnbzvqRTc_SiAXRFBDSSooLKlUcDM0iW-H4Q8_2bvNUGXzsrB8HBuwpxbI1gLixPuukksNkD7BRe9MCY-lsiYYn5IAALT33NwUfzpRLmqEfBjpLFeoDsxfSUnhbcuSj9gINEY9pdw9YVkwXgAhCeO-l5LJz2O77rOtmFJG2xrRD5LQY1glz6bvw9ZYeEcvbssJffWRyH32-g_SrzGmNsaVq4a2MDo4dVdGndq_ER3V-pSk348xjoV-cByDsDMtGTTYxIgBiUr6Hu_PLsKqXYn2hLOF_sQhzQhcikhQAJ2rKIxxIZpNUp3QyCCbx3qC1bNxcy6QmOidDKV51l6p1TmdyJOBJhjyPMEtwhOjWBr2BNEH7C98Z2Lu8wn_jyXtnOkIituyNe_dbQN_w5cyFU9R_FV-phtDFeIJebOK-2myj7QHf48XbWLOLylM2X72UQhrxHgtqxYG1PjhyfQFoXZqJJP0z5Xa63JdA2Yxs7nlMCEsFJNPfmmy_jSxVNGQ2gHubTHalHU-HTnHSZJ24wz78N9V0umhIXp5y8U_Yj8R64z7DtIBaWee1AxGRjo0RMCszjlWAxmByTk5cd59EFo3_vFUXkuyjbjLxvWD3XVRF7N-VtNr4xUtkvzJU2lD2bpHBh_CuUtgDp9-cSsV7EKPvZPNSTSre0QLkS-idvQb5gEJPEFJ0a_Zz_VySqXGzWFANRjSsXZ2TG_AMeGM1PpajCELpMy1SbLfWF3KFF1RlTd5kNfyGgiD-646m7uPfziDWmMAhk49YQX5FG2p-s-gscVkODYDXEESd359iXQ5yrivxvZRM73IRhm2GCnLeLnm5G9mTyZPOAJQYEq-sD7gWtR0L02fwv1bT0SD8dqzQwU1ECtdr4-XWpD01sjouKBjWr-MFFd1mUs8zYOi_2317Nuuv8Ffmp04PQJe0NsHQuQtd6FQIU212ncedGhOUJjZaF11NEwzLBQG7uEpQqSMMPgBm7apekzUirTs3y2LoI_69H6Z5F55Hfx2RG0ALnjoOQHNdis1ni8yMhEPjHmkNtxRYssMoFXgf6kL0NV158Lg6_fUgISH6KeZdWdIvdGkW5NKkZ1RDkJ1T9XS2M0Ln7bMqOLFc9cQDYBpgZ7zok-MVl0CnPbhCHL19gvOEhRqIdbuBr8Bf3gJsoLaA0Z5x2IbISSbJcD5_LKhYOck0HjK57qOuNiK41-bLCDKAZhyoZGuUiIQUSMaK_gKz0xb58ptqxOvO0wSHIT4OHxMxaGPfDZ45QUGCy0DkxUVfVG8TcxRZyDOfFGNQFBWGnORRpZaXvBa7358C47FfcAFeGd9Acen-cHC1kZ-h19e7ozPMQK6i-Ik84epTe9DVsaeoNzfiybxLMeHesh612w7JK4HbUagRQO9gvaPbJLlvYj26G4-oppfPZGtzBm00]-->
+    </g>
+</svg>

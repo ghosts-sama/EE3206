@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="249px" preserveAspectRatio="none" style="width:1541px;height:249px;background:#FFFFFF;" version="1.1" viewBox="0 0 1541 249" width="1541px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <!--class EmptyDeckException-->
+        <g id="elem_EmptyDeckException">
+            <rect codeLine="9" fill="#F1F1F1" height="78.8281" id="EmptyDeckException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="264" x="7" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="132" x="73" y="26.5332">EmptyDeckException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="270" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="13" y="53.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8" x2="270" y1="60.2188" y2="60.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="252" x="13" y="78.752">+EmptyDeckException(message: String)</text>
+        </g>
+        <!--class GameStalledException-->
+        <g id="elem_GameStalledException">
+            <rect codeLine="15" fill="#F1F1F1" height="78.8281" id="GameStalledException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="274" x="306" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="142" x="372" y="26.5332">GameStalledException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="307" x2="579" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="312" y="53.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="307" x2="579" y1="60.2188" y2="60.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="262" x="312" y="78.752">+GameStalledException(message: String)</text>
+        </g>
+        <!--class InvalidCardException-->
+        <g id="elem_InvalidCardException">
+            <rect codeLine="21" fill="#F1F1F1" height="78.8281" id="InvalidCardException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="264" x="615" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="132" x="681" y="26.5332">InvalidCardException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="616" x2="878" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="621" y="53.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="616" x2="878" y1="60.2188" y2="60.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="252" x="621" y="78.752">+InvalidCardException(message: String)</text>
+        </g>
+        <!--class InvalidConfigurationException-->
+        <g id="elem_InvalidConfigurationException">
+            <rect codeLine="27" fill="#F1F1F1" height="78.8281" id="InvalidConfigurationException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="318" x="914" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="186" x="980" y="26.5332">InvalidConfigurationException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="915" x2="1231" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="920" y="53.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="915" x2="1231" y1="60.2188" y2="60.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="306" x="920" y="78.752">+InvalidConfigurationException(message: String)</text>
+        </g>
+        <!--class InvalidMoveException-->
+        <g id="elem_InvalidMoveException">
+            <rect codeLine="33" fill="#F1F1F1" height="78.8281" id="InvalidMoveException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="267" x="1267.5" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="135" x="1333.5" y="26.5332">InvalidMoveException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="1268.5" x2="1533.5" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="1273.5" y="53.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="1268.5" x2="1533.5" y1="60.2188" y2="60.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="255" x="1273.5" y="78.752">+InvalidMoveException(message: String)</text>
+        </g>
+        <!--class UnoException-->
+        <g id="elem_UnoException">
+            <rect codeLine="39" fill="#F1F1F1" height="96.4375" id="UnoException" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="338" x="578" y="146"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="86" x="704" y="165.5332">UnoException</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="579" x2="915" y1="173.6094" y2="173.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="176" x="584" y="192.1426">-serialVersionUID: long = 1L</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="579" x2="915" y1="199.2188" y2="199.2188"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="206" x="584" y="217.752">+UnoException(message: String)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="326" x="584" y="235.3613">+UnoException(message: String, cause: Throwable)</text>
+        </g>
+        <!--link EmptyDeckException to UnoException-->
+        <g id="link_EmptyDeckException_UnoException">
+            <path codeLine="46" d="M271.38,81.88 C276.99,83.28 282.55,84.66 288,86 C383.75,109.53 473.5186,130.5729 560.2886,150.5429 " fill="none" id="EmptyDeckException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="577.83,154.58,561.6343,144.6957,558.9429,156.39,577.83,154.58" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link GameStalledException to UnoException-->
+        <g id="link_GameStalledException_UnoException">
+            <path codeLine="47" d="M523.67,86.11 C562.01,104.46 591.9529,118.8011 632.3529,138.1311 " fill="none" id="GameStalledException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="648.59,145.9,634.9425,132.7187,629.7632,143.5435,648.59,145.9" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link InvalidCardException to UnoException-->
+        <g id="link_InvalidCardException_UnoException">
+            <path codeLine="48" d="M747,86.11 C747,104.46 747,108.57 747,127.9 " fill="none" id="InvalidCardException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="747,145.9,753,127.9,741,127.9,747,145.9" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link InvalidConfigurationException to UnoException-->
+        <g id="link_InvalidConfigurationException_UnoException">
+            <path codeLine="49" d="M986.49,86.11 C945.37,104.46 912.2872,119.2338 868.9772,138.5638 " fill="none" id="InvalidConfigurationException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="852.54,145.9,871.4226,144.0429,866.5318,133.0848,852.54,145.9" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--link InvalidMoveException to UnoException-->
+        <g id="link_InvalidMoveException_UnoException">
+            <path codeLine="50" d="M1267.27,81.9 C1261.44,83.3 1255.66,84.68 1250,86 C1139.16,111.91 1031.5769,134.9042 933.8169,155.1242 " fill="none" id="InvalidMoveException-to-UnoException" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="none" points="916.19,158.77,935.0322,160.9998,932.6016,149.2485,916.19,158.77" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--SRC=[hP9DQy9054NtyolUic83xLQmKAgKG5sbTl-SlCQ7avamRsArrl_UA1GQCdv0t0o4ERddmbnPiQtGOmdQeCXp29uNTQ1KEvlnDy63Md9EeDbhGqeTAPYMLTXEIA-c6qrLO6TXfm2IdGGChFSWv1dD1tbfxkRfP0J6sGB6yFXsu9Bc67P3xaeImO96a3KrR35G-p_ZAvQK1JI6yZxEMCmPQshNQ3X_GT_B6ekvmkhi9nUrnmD-2tqqxtAFcLlJ3VIjc3FMkNLzRFz_xrek0FUWiPRcyttftHSk31sBHUQU93zFhQegkj0k5ftKQIo-WPDy-wqws2y0]-->
+    </g>
+</svg>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="672px" preserveAspectRatio="none" style="width:828px;height:672px;background:#FFFFFF;" version="1.1" viewBox="0 0 828 672" width="828px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <!--class GameConfig-->
+        <g id="elem_GameConfig">
+            <rect codeLine="5" fill="#F1F1F1" height="166.875" id="GameConfig" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="583" x="122.5" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="79" x="374.5" y="26.5332">GameConfig</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="123.5" x2="704.5" y1="34.6094" y2="34.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="128.5" y="53.1426">-ruleSet: RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="170" x="128.5" y="70.752">-playerNames: List&lt;String&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="195" x="128.5" y="88.3613">-aiStrategyNames: List&lt;String&gt;</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="123.5" x2="704.5" y1="95.4375" y2="95.4375"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="571" x="128.5" y="113.9707">+GameConfig(ruleSet: RuleSet, playerNames: List&lt;String&gt;, aiStrategyNames: List&lt;String&gt;)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="146" x="128.5" y="131.5801">+getRuleSet(): RuleSet</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="204" x="128.5" y="149.1895">+getPlayerNames(): List&lt;String&gt;</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="229" x="128.5" y="166.7988">+getAiStrategyNames(): List&lt;String&gt;</text>
+        </g>
+        <!--class RuleSet-->
+        <g id="elem_RuleSet">
+            <rect codeLine="16" fill="#F1F1F1" height="431.0156" id="RuleSet" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="814" x="7" y="234"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="50" x="389" y="253.5332">RuleSet</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="820" y1="261.6094" y2="261.6094"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="143" x="13" y="280.1426">-initialHandSize: int = 7</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="142" x="13" y="297.752">-targetScore: int = 500</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="190" x="13" y="315.3613">-allowStacking: boolean = true</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="280" x="13" y="332.9707">-allowDrawFourOnDrawTwo: boolean = false</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="169" x="13" y="350.5801">-forcePlay: boolean = false</text>
+            <line style="stroke:#181818;stroke-width:1.0;" x1="8" x2="820" y1="357.6563" y2="357.6563"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="68" x="13" y="376.1895">+RuleSet()</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="802" x="13" y="393.7988">+RuleSet(initialHandSize: int, targetScore: int, allowStacking: boolean, allowDrawFourOnDrawTwo: boolean, forcePlay: boolean)</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="152" x="13" y="411.4082">+getInitialHandSize(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="276" x="13" y="429.0176">+setInitialHandSize(initialHandSize: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="235" x="13" y="446.627">-validateInitialHandSize(value: int): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="140" x="13" y="464.2363">+getTargetScore(): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="247" x="13" y="481.8457">+setTargetScore(targetScore: int): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" text-decoration="underline" textLength="223" x="13" y="499.4551">-validateTargetScore(value: int): int</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="173" x="13" y="517.0645">+isAllowStacking(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="301" x="13" y="534.6738">+setAllowStacking(allowStacking: boolean): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="258" x="13" y="552.2832">+isAllowDrawFourOnDrawTwo(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="471" x="13" y="569.8926">+setAllowDrawFourOnDrawTwo(allowDrawFourOnDrawTwo: boolean): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151" x="13" y="587.502">+isForcePlay(): boolean</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="253" x="13" y="605.1113">+setForcePlay(forcePlay: boolean): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101" x="13" y="622.7207">+validate(): void</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="117" x="13" y="640.3301">+describe(): String</text>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="13" y="657.9395">+toString(): String</text>
+        </g>
+        <!--reverse link GameConfig to RuleSet-->
+        <g id="link_GameConfig_RuleSet">
+            <path codeLine="42" d="M414,186.3 C414,204.63 414,212.88 414,233.81 " fill="none" id="GameConfig-backto-RuleSet" style="stroke:#181818;stroke-width:1.0;"/>
+            <polygon fill="#181818" points="414,174.3,410,180.3,414,186.3,418,180.3,414,174.3" style="stroke:#181818;stroke-width:1.0;"/>
+        </g>
+        <!--SRC=[XLHTIyCm57tVhxYFcxQm5n6A2aEP3aJ5xW_4DAiNisGawSOS- -yc_Ko_vaj9xxavv-HS4ls3OaSKsGBbHEk5CGg_CiDML8eOVndC9z-OCA2eA6UJITu5psJB7gNOO0gd2K2eCivYPYBuB1QkjkFaoDIRxTGHlA8sTx7b5kc30mdQ7s9OUXnf2Etdkf6PTXK26EKFu2Bxp36dp9H4qvdlsW4V3R43EyvSnwBDt-iwLpcLn4L8AD0WuIz492xP250Ok8TRXncYB6zCfQhhD_DvdXJdyX0RGksWqWY-fEIC28iRbR6wuKcHmr9cwbsurVeW_SuDuJfltKX5cJlU89f7NgVY_mmv3w3hsUO-wBMiZriCe6-icjAgBUsYjb8Er7rmoAVTi9UOk0EUj246wHdsX6DYvzVTR-jPlQkKiHxMpK7R-ZxGJUEIhhzlI1Frma_IYPQnbC9jU3Zsna35rvl0276_xvy1jgIMrIpxx0qqCF26euffwjKIfgbzcV9QSSrSrSXYxLNjtVDUfwimh2xX7m00]-->
+    </g>
+</svg>
